@@ -10,7 +10,7 @@ export const mockRecipeDetail = {
   title: 'Trà sữa truyền thống',
   description: 'Ngon tuyệt',
   subtitle: 'Annie Vo và các bạn khác đã thích',
-  visibility: 'public',
+  isPublic: true,
   reactions: [
     { label: '😍', count: 13 },
     { label: '❤️', count: 12 },

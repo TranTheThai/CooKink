@@ -39,7 +39,6 @@ export default function PostDetailPage() {
     if (fromState?.focusComment) {
       focusComment();
     }
-    // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
 
   return (

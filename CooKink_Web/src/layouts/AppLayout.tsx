@@ -127,9 +127,6 @@ const AppLayout: React.FC = () => {
                 <NavLink to="/auth" className="btn-outline">
                   Đăng nhập
                 </NavLink>
-                <NavLink to="/register" className="btn">
-                  Đăng ký
-                </NavLink>
               </>
             )}
           </div>

@@ -1,6 +1,7 @@
+import { useEffect, useRef, useState } from 'react';
 import { Bot, UserRound, Send, Sparkles, Clock3, Wand2, BookOpen } from 'lucide-react';
 
-const messages = [
+const initialMessages = [
   {
     from: 'ai',
     time: '09:20',
@@ -47,6 +48,27 @@ const tips = [
 ];
 
 export default function AssistantPage() {
+  const [messages, setMessages] = useState(initialMessages);
+  const [input, setInput] = useState('');
+  const threadRef = useRef<HTMLDivElement>(null);
+
+  const handleSend = () => {
+    const text = input.trim();
+    if (!text) return;
+    const time = new Date().toLocaleTimeString('vi-VN', {
+      hour: '2-digit',
+      minute: '2-digit',
+    });
+
+    setMessages((prev) => [...prev, { from: 'user', time, text }]);
+    setInput('');
+  };
+
+  useEffect(() => {
+    if (!threadRef.current) return;
+    threadRef.current.scrollTop = threadRef.current.scrollHeight;
+  }, [messages]);
+
   return (
     <section className="assistant-studio panel">
       <header className="assistant-studio-head">
@@ -62,15 +84,7 @@ export default function AssistantPage() {
 
       <div className="assistant-studio-body">
         <div className="assistant-studio-main">
-          <div className="assistant-studio-prompts">
-            {quickPrompts.map((prompt) => (
-              <button key={prompt} className="assistant-studio-chip" type="button">
-                {prompt}
-              </button>
-            ))}
-          </div>
-
-          <div className="assistant-studio-thread">
+          <div className="assistant-studio-thread" ref={threadRef}>
             <div className="assistant-studio-day">Hôm nay</div>
             {messages.map((msg, idx) => (
               <div key={`${msg.from}-${idx}`} className={`assistant-studio-row ${msg.from}`}>
@@ -84,17 +98,40 @@ export default function AssistantPage() {
           </div>
 
           <div className="assistant-studio-composer">
-            <div className="assistant-studio-composer-row">
-              <input placeholder="Ví dụ: Mình có trứng, cà chua, hành tây. Gợi ý món tối trong 25 phút." />
-              <button className="btn assistant-studio-send" type="button">
+            <form
+              className="assistant-studio-composer-row"
+              onSubmit={(event) => {
+                event.preventDefault();
+                handleSend();
+              }}
+            >
+              <input
+                placeholder="Ví dụ: Mình có trứng, cà chua, hành tây. Gợi ý món tối trong 25 phút."
+                value={input}
+                onChange={(event) => setInput(event.target.value)}
+              />
+              <button className="btn assistant-studio-send" type="submit">
                 <Send size={16} />
                 Gửi
               </button>
-            </div>
+            </form>
             <div className="assistant-studio-latency">
               <Clock3 size={14} />
               Phản hồi trung bình: 2 - 4 giây
             </div>
+          </div>
+
+          <div className="assistant-studio-prompts">
+            {quickPrompts.map((prompt) => (
+              <button
+                key={prompt}
+                className="assistant-studio-chip"
+                type="button"
+                onClick={() => setInput(prompt)}
+              >
+                {prompt}
+              </button>
+            ))}
           </div>
         </div>
 

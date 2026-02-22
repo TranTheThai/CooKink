@@ -38,8 +38,8 @@ export default function RecipeDetailPage() {
         <div className="recipe-info">
           <div className="recipe-title-row">
             <div className="recipe-title">{recipe.title}</div>
-            <span className={`visibility-badge ${recipe.visibility}`}>
-              {recipe.visibility === 'public' ? (
+            <span className={`visibility-badge ${recipe.isPublic ? 'public' : 'private'}`}>
+              {recipe.isPublic ? (
                 <>
                   <Globe size={16} /> Public
                 </>

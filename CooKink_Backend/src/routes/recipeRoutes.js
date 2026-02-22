@@ -1,6 +1,6 @@
 const express = require('express');
 const router = express.Router();
-const { requireAuth } = require('../middlewares/authMiddleware');
+const { requireAuth, optionalAuth } = require('../middlewares/authMiddleware');
 const {
   listRecipes,
   getRecipe,
@@ -8,9 +8,15 @@ const {
   updateRecipe,
   deleteRecipe,
 } = require('../controllers/recipeController');
+const {
+  listRecipeComments,
+  createRecipeComment,
+} = require('../controllers/commentController');
 
 router.get('/', listRecipes);
-router.get('/:id', getRecipe);
+router.get('/:id/comments', optionalAuth, listRecipeComments);
+router.post('/:id/comments', requireAuth, createRecipeComment);
+router.get('/:id', optionalAuth, getRecipe);
 router.post('/', requireAuth, createRecipe);
 router.put('/:id', requireAuth, updateRecipe);
 router.delete('/:id', requireAuth, deleteRecipe);

@@ -1,5 +1,5 @@
 import { NavLink, Outlet } from 'react-router-dom';
-import { Sparkles, Moon, Sun } from 'lucide-react';
+import { Moon, Sun } from 'lucide-react';
 import logoHeader from '../assets/logo.png';
 import authPreviewFeed from '../assets/auth-preview-feed.svg';
 import authPreviewRecipes from '../assets/auth-preview-recipes.svg';
@@ -28,10 +28,6 @@ export default function AuthLayout() {
             {isDark ? <Sun size={18} /> : <Moon size={18} />}
             <span>{isDark ? 'Light' : 'Dark'}</span>
           </button>
-          <NavLink to="/assistant" className="btn-gradient">
-            <Sparkles size={18} />
-            Trợ lý AI
-          </NavLink>
           <NavLink to="/auth" className="btn-outline">
             Đăng nhập
           </NavLink>

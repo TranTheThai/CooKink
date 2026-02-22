@@ -15,7 +15,7 @@ const recipeSchema = new mongoose.Schema(
     likes: { type: Number, default: 0 },
     cooksnaps: { type: Number, default: 0 },
     owner: { type: mongoose.Schema.Types.ObjectId, ref: 'User' },
-    visibility: { type: String, enum: ['public', 'private'], default: 'public' },
+    isPublic: { type: Boolean, default: false },
   },
   { timestamps: true }
 );
