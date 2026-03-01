@@ -1,9 +1,10 @@
 import React from 'react';
-import { View, Text, StyleSheet, ScrollView, ImageBackground, TouchableOpacity } from 'react-native';
+import { View, Text, StyleSheet, ScrollView, Image, ImageBackground, TouchableOpacity } from 'react-native';
 import { ArrowLeft, Bell, Heart, MoreHorizontal, GripVertical } from 'lucide-react-native';
 import Screen from '../../src/components/Screen';
 import { COLORS, FONTS, SHADOW } from '../../src/theme';
 import { mockRecipeDetail } from '../../src/MOCK_DATA/recipes';
+import { cloudinaryPresets, cloudinaryUrl } from '../../src/utils/cloudinary';
 
 export default function RecipeDetail() {
   // MOCK DATA: Khi nối backend, thay mockRecipeDetail bằng fetch GET /api/recipes/:id
@@ -14,7 +15,7 @@ export default function RecipeDetail() {
       <ScrollView showsVerticalScrollIndicator={false} contentContainerStyle={styles.content}
       >
         <ImageBackground
-          source={{ uri: recipe.heroImage }}
+          source={{ uri: cloudinaryUrl(recipe.heroImage, cloudinaryPresets.hero) }}
           style={styles.hero}
         >
           <View style={styles.heroTop}>
@@ -67,7 +68,14 @@ export default function RecipeDetail() {
                 <Text style={styles.stepIndexText}>{index + 1}</Text>
               </View>
               <Text style={styles.stepText}>{step.text}</Text>
-              <View style={styles.stepImage} />
+              {step.imageUrl ? (
+                <Image
+                  source={{ uri: cloudinaryUrl(step.imageUrl, cloudinaryPresets.step) }}
+                  style={styles.stepImage}
+                />
+              ) : (
+                <View style={styles.stepImage} />
+              )}
             </View>
           ))}
         </View>

@@ -10,6 +10,7 @@ import {
 } from 'react-native';
 import Screen from '../../src/components/Screen';
 import { COLORS, FONTS, SHADOW } from '../../src/theme';
+import { cloudinaryPresets, cloudinaryUrl } from '../../src/utils/cloudinary';
 
 const recent = [
   { title: 'Bánh rán dorayaki', uri: 'https://images.unsplash.com/photo-1504674900247-0877df9cc836' },
@@ -50,7 +51,10 @@ export default function Saved() {
         <ScrollView horizontal showsHorizontalScrollIndicator={false} style={styles.hScroller}>
           {recent.map((item) => (
             <View key={item.title} style={styles.hCard}>
-              <Image source={{ uri: item.uri }} style={styles.hCardImage} />
+              <Image
+                source={{ uri: cloudinaryUrl(item.uri, cloudinaryPresets.card) }}
+                style={styles.hCardImage}
+              />
               <Text style={styles.hCardText}>{item.title}</Text>
             </View>
           ))}
@@ -59,7 +63,10 @@ export default function Saved() {
         <Text style={styles.sectionTitle}>Đã lưu ({savedItems.length} món)</Text>
         {savedItems.map((item) => (
           <View key={item.title} style={styles.vCard}>
-            <Image source={{ uri: item.uri }} style={styles.vCardImage} />
+            <Image
+              source={{ uri: cloudinaryUrl(item.uri, cloudinaryPresets.thumb) }}
+              style={styles.vCardImage}
+            />
             <View style={styles.vCardText}>
               <Text style={styles.vCardTitle}>{item.title}</Text>
               <Text style={styles.vCardSub}>Thêm vào bộ sưu tập</Text>
@@ -70,7 +77,10 @@ export default function Saved() {
         <Text style={styles.sectionTitle}>Món-tủ (1 món)</Text>
         {savedItems.map((item) => (
           <View key={`${item.title}-fav`} style={styles.vCard}>
-            <Image source={{ uri: item.uri }} style={styles.vCardImage} />
+            <Image
+              source={{ uri: cloudinaryUrl(item.uri, cloudinaryPresets.thumb) }}
+              style={styles.vCardImage}
+            />
             <View style={styles.vCardText}>
               <Text style={styles.vCardTitle}>{item.title}</Text>
               <Text style={styles.vCardSub}>Công thức yêu thích</Text>

@@ -1,0 +1,53 @@
+/** @type {import('tailwindcss').Config} */
+module.exports = {
+  content: ['./index.html', './src/**/*.{js,ts,jsx,tsx}'],
+  darkMode: ['class', '.theme-dark'],
+  theme: {
+    extend: {
+      colors: {
+        primary: 'var(--primary)',
+        secondary: 'var(--primary-2)',
+        main: 'var(--primary-2)',
+        lightPink: '#f2e4f9',
+        light: {
+          100: '#edf3ff',
+          200: '#f4eeff',
+          300: '#eef4ff',
+        },
+        dark: {
+          100: '#1a2439',
+          200: '#20304a',
+        },
+        'primary-2': 'var(--primary-2)',
+        ink: 'var(--ink)',
+        muted: 'var(--muted)',
+        line: 'var(--line)',
+        surface: 'var(--surface)',
+        glass: 'var(--glass)',
+        soft: 'var(--soft)',
+        'bg-1': 'var(--bg-1)',
+        'bg-2': 'var(--bg-2)',
+        'bg-3': 'var(--bg-3)',
+        'ui-surface-0': 'var(--ui-surface-0)',
+        'ui-surface-1': 'var(--ui-surface-1)',
+        'ui-surface-2': 'var(--ui-surface-2)',
+        'ui-surface-3': 'var(--ui-surface-3)',
+        'ui-border': 'var(--ui-border)',
+        'ui-text': 'var(--ui-text)',
+        'ui-muted': 'var(--ui-muted)',
+        'ui-icon': 'var(--ui-icon)',
+        'ui-action': 'var(--ui-action)',
+        'ui-action-hover': 'var(--ui-action-hover)',
+        'ui-overlay': 'var(--ui-overlay)',
+        'step-badge-bg': 'var(--step-badge-bg)',
+        'step-badge-text': 'var(--step-badge-text)',
+        'step-badge-border': 'var(--step-badge-border)',
+      },
+      boxShadow: {
+        app: 'var(--shadow)',
+        ui: 'var(--ui-shadow)',
+      },
+    },
+  },
+  plugins: [],
+}

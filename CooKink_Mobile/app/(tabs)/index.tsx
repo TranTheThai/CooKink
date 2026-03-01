@@ -12,6 +12,7 @@ import {
 import { Sparkles, Search } from 'lucide-react-native';
 import Screen from '../../src/components/Screen';
 import { COLORS, FONTS, SHADOW } from '../../src/theme';
+import { cloudinaryPresets, cloudinaryUrl } from '../../src/utils/cloudinary';
 
 const { width } = Dimensions.get('window');
 const CARD_W = (width - 52) / 2;
@@ -106,7 +107,10 @@ export default function Home() {
         <View style={styles.grid}>
           {trending.map((item) => (
             <View key={item.title} style={styles.card}>
-              <Image source={{ uri: item.uri }} style={styles.cardImage} />
+              <Image
+                source={{ uri: cloudinaryUrl(item.uri, cloudinaryPresets.card) }}
+                style={styles.cardImage}
+              />
               <View style={styles.cardOverlay} />
               <Text style={styles.cardText}>{item.title}</Text>
             </View>
@@ -119,7 +123,10 @@ export default function Home() {
 
         {premium.map((item) => (
           <TouchableOpacity key={item.title} style={styles.premiumRow}>
-            <Image source={{ uri: item.uri }} style={styles.premiumImage} />
+            <Image
+              source={{ uri: cloudinaryUrl(item.uri, cloudinaryPresets.thumb) }}
+              style={styles.premiumImage}
+            />
             <View style={styles.premiumText}>
               <Text style={styles.premiumTitle}>{item.title}</Text>
               <Text style={styles.premiumSub}>{item.subtitle}</Text>

@@ -13,7 +13,7 @@ const {
   createRecipeComment,
 } = require('../controllers/commentController');
 
-router.get('/', listRecipes);
+router.get('/', optionalAuth, listRecipes);
 router.get('/:id/comments', optionalAuth, listRecipeComments);
 router.post('/:id/comments', requireAuth, createRecipeComment);
 router.get('/:id', optionalAuth, getRecipe);

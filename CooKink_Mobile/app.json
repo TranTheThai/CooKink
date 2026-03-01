@@ -18,6 +18,17 @@
     "plugins": [
       "expo-router",
       "expo-font"
-    ]
+    ],
+    "ios": {
+      "infoPlist": {
+        "NSPhotoLibraryUsageDescription": "Cho phép CooKink truy cập thư viện ảnh để tải ảnh món ăn."
+      }
+    },
+    "android": {
+      "permissions": [
+        "READ_MEDIA_IMAGES",
+        "READ_EXTERNAL_STORAGE"
+      ]
+    }
   }
 }
