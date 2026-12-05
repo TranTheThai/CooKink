@@ -1,0 +1,1479 @@
+{
+  "ai": {
+    "chat": {
+      "aiTyping": "AI đang trả lời...",
+      "send": "Gửi",
+      "sendMessage": "Gửi tin nhắn",
+      "sendMessageFailed": "Không thể gửi câu hỏi tới AI.",
+      "welcomeMessage": "Xin chào, mình là trợ lý CooKink. Bạn có thể hỏi nhanh ngay tại màn hình hiện tại."
+    },
+    "service": {
+      "fallbackReply": "Mình đã nhận câu hỏi ở ngữ cảnh \"{{screenLabel}}\": \"{{prompt}}\". Hiện AI backend chưa phản hồi, bạn thử lại sau vài giây nhé."
+    },
+    "widget": {
+      "closeQuickChat": "Đóng chat nhanh",
+      "collapseAssistant": "Thu gọn trợ lý AI",
+      "collapseTooltip": "Thu gọn",
+      "context": "Context",
+      "contextLabels": {
+        "createPost": "Tạo bài viết",
+        "createRecipe": "Tạo công thức",
+        "editRecipe": "Chỉnh sửa công thức",
+        "feed": "Bảng tin",
+        "general": "Tổng quát",
+        "postDetail": "Chi tiết bài viết",
+        "profile": "Trang cá nhân",
+        "recipeDetail": "Chi tiết món ăn",
+        "search": "Tìm kiếm"
+      },
+      "cookTimeMinutes": "{{minutes}} phút",
+      "expandAssistant": "Mở trợ lý AI",
+      "expandTooltip": "Phóng to",
+      "hideLabel": "Ẩn AI",
+      "inputPlaceholder": "Hỏi trợ lý AI của bạn...",
+      "openLabel": "CooKink AI",
+      "quickAssistant": "Trợ lý AI nhanh",
+      "quickPrompts": {
+        "quickPho": "Cách nấu phở nhanh trong 30 phút?",
+        "recipeWithChickenAndMushrooms": "Tạo công thức với ức gà và nấm",
+        "whatToEatToday": "Hôm nay nên ăn gì?"
+      },
+      "servingsPortions": "{{servings}} khẩu phần",
+      "suggestedDishTitle": "Món gợi ý",
+      "suggestedRecipeTitle": "Công thức gợi ý",
+      "today": "Hôm nay",
+      "applyRecipe": "Áp dụng tạo công thức",
+      "closeTooltip": "Đóng",
+      "quickCreatePrompt": "Bạn có muốn tạo món nhanh với công thức này không?"
+    }
+  },
+  "collections": {
+    "modal": {
+      "closeAria": "Đóng modal bộ sưu tập",
+      "closeCreateDialogAria": "Đóng modal tạo bộ sưu tập",
+      "confirmRemoveAll": "Bạn có chắc muốn bỏ lưu mục này khỏi tất cả bộ sưu tập không?",
+      "createButton": "Tạo ngay",
+      "createDialogDescription": "Quản lý lưu trữ dễ dàng hơn với bộ sưu tập.",
+      "createDialogTitle": "Tạo bộ sưu tập mới",
+      "createFailedTitle": "Tạo bộ sưu tập thất bại",
+      "createLabel": "Tên bộ sưu tập mới",
+      "createToggle": "Tạo bộ sưu tập mới",
+      "createdMessage": "Bộ sưu tập \"{{name}}\" đã sẵn sàng để sử dụng.",
+      "createdTitle": "Đã tạo bộ sưu tập",
+      "descriptionLabel": "Mô tả bộ sưu tập",
+      "deselectAll": "Bỏ chọn tất cả",
+      "itemsSummary": "{{count}} nội dung đã lưu trữ",
+      "listDescription": "Bạn có thể chọn nhiều bộ sưu tập cùng lúc.",
+      "selectAll": "Chọn tất cả",
+      "loadFailedTitle": "Không thể tải bộ sưu tập",
+      "loading": "Đang tải bộ sưu tập...",
+      "missingNameMessage": "Nhập tên bộ sưu tập trước khi tạo.",
+      "missingNameTitle": "Thiếu tên bộ sưu tập",
+      "postEmptyState": "Bạn chưa có bộ sưu tập bài viết nào. Hệ thống sẽ tự tạo mục Lưu trữ khi bạn lưu bài viết.",
+      "postLabel": "Bài viết",
+      "postListTitle": "Bộ sưu tập bài viết",
+      "postDescriptionPlaceholder": "Ví dụ: Những bài viết muốn tham khảo lại khi cần cảm hứng.",
+      "postNamePlaceholder": "Ví dụ: Bài viết muốn xem lại",
+      "publicHint": "Bộ sưu tập sẽ được hiển thị trên hồ sơ của bạn.",
+      "publicLabel": "Đặt ở chế độ công khai",
+      "recipeEmptyState": "Bạn chưa có bộ sưu tập công thức nào. Hệ thống sẽ tự tạo mục Yêu thích khi bạn lưu công thức.",
+      "recipeLabel": "Công thức",
+      "recipeListTitle": "Bộ sưu tập công thức",
+      "recipeDescriptionPlaceholder": "Ví dụ: Các món nấu cuối tuần hoặc công thức đang muốn thử.",
+      "recipeNamePlaceholder": "Ví dụ: Món cuối tuần",
+      "removedAllMessage": "{{target}} đã được gỡ khỏi tất cả bộ sưu tập của bạn.",
+      "removedAllTitle": "Đã bỏ lưu khỏi bộ sưu tập",
+      "saveButton": "Lưu thay đổi",
+      "saveFailedTitle": "Không thể cập nhật bộ sưu tập",
+      "savedMessage": "{{target}} đã được cập nhật vào các bộ sưu tập đã chọn.",
+      "savedTitle": "Đã cập nhật bộ sưu tập",
+      "selectedCount": "{{count}} đã chọn",
+      "title": "Thêm vào bộ sưu tập",
+      "tryAgain": "Vui lòng thử lại."
+    },
+    "system": {
+      "postSaved": "Lưu trữ",
+      "recipeFavorites": "Yêu thích"
+    }
+  },
+  "app": {
+    "footer": "CooKink © 2026. Dành cho những người yêu nấu ăn tại nhà."
+  },
+  "accessDenied": {
+    "title": "Không có quyền truy cập",
+    "description": "Tài khoản hiện tại không được phép truy cập khu vực này.",
+    "backToUserPage": "Về trang người dùng"
+  },
+  "auth": {
+    "panel": {
+      "tabs": {
+        "signIn": "Đăng nhập",
+        "signUp": "Đăng ký"
+      },
+      "description": "Tham gia cộng đồng yêu bếp núc, chia sẻ công thức và khám phá hàng ngàn món ăn hấp dẫn.",
+      "features": {
+        "recipes": {
+          "title": "Hàng ngàn công thức",
+          "subtitle": "Đa dạng món ngon mỗi ngày"
+        },
+        "community": {
+          "title": "Cộng đồng yêu bếp",
+          "subtitle": "Chia sẻ và học hỏi cùng nhau"
+        }
+      },
+      "fields": {
+        "fullName": "Họ và tên",
+        "email": "Email",
+        "loginIdentifier": "Email hoặc tên đăng nhập",
+        "password": "Mật khẩu",
+        "confirmPassword": "Xác nhận mật khẩu"
+      },
+      "placeholders": {
+        "fullName": "Nhập họ và tên của bạn",
+        "email": "Nhập email của bạn",
+        "loginIdentifier": "Nhập email hoặc tên đăng nhập",
+        "password": "Nhập mật khẩu của bạn",
+        "confirmPassword": "Nhập lại mật khẩu"
+      },
+      "rememberMe": "Ghi nhớ đăng nhập",
+      "forgotPassword": "Quên mật khẩu?",
+      "showPassword": "Hiển thị mật khẩu",
+      "hidePassword": "Ẩn mật khẩu",
+      "submitSignIn": "Đăng nhập",
+      "submitSignUp": "Đăng ký",
+      "submittingSignIn": "Đang đăng nhập...",
+      "submittingSignUp": "Đang tạo tài khoản...",
+      "switchToSignUpPrefix": "Chưa có tài khoản?",
+      "switchToSignUpAction": "Đăng ký ngay",
+      "switchToSignInPrefix": "Đã có tài khoản?",
+      "switchToSignInAction": "Đăng nhập",
+      "successTitle": "Thành công",
+      "successSignIn": "Đăng nhập thành công.",
+      "successSignUp": "Tạo tài khoản thành công.",
+      "errors": {
+        "passwordLength": "Mật khẩu cần ít nhất 8 ký tự.",
+        "passwordMismatch": "Mật khẩu xác nhận chưa khớp.",
+        "invalidToken": "Không nhận được phiên đăng nhập hợp lệ.",
+        "signInFailed": "Đăng nhập thất bại, vui lòng thử lại.",
+        "signUpFailed": "Đăng ký thất bại, vui lòng thử lại."
+      }
+    },
+    "info": {
+      "acceptTerms": "Tôi đồng ý với Điều khoản sử dụng và Chính sách bảo mật",
+      "discoveryDescription": "Tìm kiếm cảm hứng từ hàng ngàn công thức được chia sẻ bởi cộng đồng CooKink.",
+      "discoveryTitle": "Khám phá mỗi ngày",
+      "followDescription": "Lưu lại công thức yêu thích và theo dõi các thành viên bạn quan tâm.",
+      "followTitle": "Yêu thích & theo dõi",
+      "headline": "Chia sẻ đam mê nấu ăn 💜",
+      "mobileDescription": "Lưu trữ, chia sẻ và khám phá hàng ngàn công thức nấu ăn ngon từ cộng đồng yêu bếp."
+    },
+    "page": {
+      "errors": {
+        "acceptTermsRequired": "Bạn cần đồng ý Điều khoản sử dụng và Chính sách bảo mật.",
+        "confirmPasswordRequired": "Vui lòng xác nhận mật khẩu.",
+        "emailInvalid": "Email không đúng định dạng.",
+        "emailRequired": "Email là bắt buộc.",
+        "fullNameRequired": "Họ và tên là bắt buộc.",
+        "loginIdentifierRequired": "Email hoặc tên đăng nhập là bắt buộc.",
+        "passwordRequired": "Mật khẩu là bắt buộc."
+      },
+      "forgotPasswordMessage": "Tính năng quên mật khẩu sẽ được cập nhật sớm.",
+      "forgotPasswordTitle": "Quên mật khẩu",
+      "signInSubtitle": "Đăng nhập để tiếp tục khám phá hàng ngàn công thức ngon mỗi ngày.",
+      "signInTitle": "Chào mừng trở lại!",
+      "signUpSubtitle": "Tham gia CooKink để lưu công thức và kết nối cộng đồng yêu bếp.",
+      "signUpTitle": "Tạo tài khoản mới"
+    },
+    "recovery": {
+      "backToLogin": "Quay lại đăng nhập",
+      "changeDescription": "Cập nhật mật khẩu định kỳ để bảo vệ tài khoản CooKink của bạn.",
+      "changeFailed": "Đổi mật khẩu thất bại, vui lòng thử lại.",
+      "changeSubmit": "Đổi mật khẩu",
+      "changeSuccess": "Đổi mật khẩu thành công.",
+      "changeTitle": "Đổi mật khẩu",
+      "changing": "Đang đổi mật khẩu...",
+      "confirmNewPasswordLabel": "Xác nhận mật khẩu mới",
+      "confirmPasswordRequired": "Vui lòng xác nhận mật khẩu.",
+      "currentPasswordLabel": "Mật khẩu hiện tại",
+      "currentPasswordRequired": "Vui lòng nhập mật khẩu hiện tại.",
+      "emailRequired": "Email là bắt buộc.",
+      "emailVerificationRequired": "Vui lòng xác thực email trước khi đổi mật khẩu.",
+      "forgotDescription": "Nhập email tài khoản CooKink để nhận hướng dẫn đặt lại mật khẩu.",
+      "forgotFailed": "Không thể gửi hướng dẫn đặt lại mật khẩu, vui lòng thử lại.",
+      "forgotTitle": "Quên mật khẩu",
+      "genericSuccess": "Nếu email tồn tại, hệ thống sẽ gửi hướng dẫn đặt lại mật khẩu.",
+      "invalidResetLink": "Liên kết đặt lại mật khẩu không hợp lệ.",
+      "loginAction": "Đăng nhập",
+      "newPasswordLabel": "Mật khẩu mới",
+      "passwordMismatch": "Xác nhận mật khẩu không khớp.",
+      "passwordRequired": "Mật khẩu là bắt buộc.",
+      "passwordRule": "Mật khẩu phải có ít nhất 8 ký tự, bao gồm chữ cái và số.",
+      "passwordSame": "Mật khẩu mới không được trùng mật khẩu hiện tại.",
+      "resetDescription": "Tạo mật khẩu mới cho tài khoản CooKink của bạn.",
+      "resetFailed": "Đặt lại mật khẩu thất bại, vui lòng thử lại.",
+      "resetSubmit": "Đặt lại mật khẩu",
+      "resetSuccess": "Đặt lại mật khẩu thành công.",
+      "resetTitle": "Đặt lại mật khẩu",
+      "resetting": "Đang đặt lại mật khẩu...",
+      "sendInstructions": "Gửi hướng dẫn",
+      "sendingInstructions": "Đang gửi..."
+    }
+  },
+  "common": {
+    "cancel": "Huỷ bỏ",
+    "success": "Thành công",
+    "close": "Đóng",
+    "confirm": "Xác nhận",
+    "delete": "Xóa",
+    "error": "Lỗi",
+    "login": "Đăng nhập",
+    "logout": "Đăng xuất",
+    "ok": "OK",
+    "save": "Lưu ngay",
+    "search": "Tìm kiếm",
+    "uploading": "Đang tải ảnh..."
+  },
+  "carousel": {
+    "countLabel": "{{count}} ảnh",
+    "selectImageAria": "Chọn ảnh {{index}}"
+  },
+  "feed": {
+    "cookTimeMinutes": "{{minutes}} phút",
+    "createPost": "Tạo bài viết",
+    "createActions": {
+      "attachRecipe": "Gắn công thức",
+      "feeling": "Cảm xúc"
+    },
+    "createPrompt": "Chia sẻ câu chuyện nấu ăn của bạn...",
+    "defaultIngredient": "Nguyên liệu",
+    "feedModes": {
+      "following": "Đang theo dõi",
+      "forYou": "Dành cho bạn",
+      "latest": "Mới nhất",
+      "trending": "Thịnh hành"
+    },
+    "favoriteRecipeFailedTitle": "Yêu thích món ăn thất bại",
+    "ingredientSearchPlaceholder": "Bạn có nguyên liệu gì hôm nay?",
+    "loadError": "Không thể tải dữ liệu bảng tin.",
+    "loadingMore": "Đang tải thêm bài viết...",
+    "loadMore": "Tải thêm bài viết",
+    "logoAlt": "Logo CooKink",
+    "needLoginFavoriteRecipeMessage": "Bạn cần đăng nhập để yêu thích món ăn.",
+    "newRecipe": "Công thức mới",
+    "noPosts": "Chưa có bài viết nào",
+    "noPostsDescription": "Những chia sẻ mới từ cộng đồng CooKink sẽ xuất hiện tại đây.",
+    "noPostsTitle": "Chưa có bài viết nào",
+    "noRecipesDescription": "Khi có món ngon mới từ cộng đồng, chúng sẽ xuất hiện tại đây.",
+    "noRecipesTitle": "Chưa có món ăn nào",
+    "popularSubtitle": "Gợi ý thêm từ cộng đồng nấu ăn CooKink",
+    "popularTitle": "Phổ biến",
+    "recommendedSubtitle": "Món ngon được cộng đồng yêu thích",
+    "recommendedTitle": "Đề xuất",
+    "refreshAction": "Làm mới",
+    "sharedByCommunity": "Công thức được chia sẻ từ cộng đồng CooKink.",
+    "sidebar": {
+      "appStore": "Tải qua App Store",
+      "googlePlay": "Tải qua Google Play",
+      "mobileDescription": "Mang cả căn bếp thông minh vào túi của bạn. Tải ngay để trải nghiệm tốt nhất!",
+      "mobileTitle": "Cookink trên điện thoại",
+      "premiumFeatures": {
+        "noAds": "Không quảng cáo",
+        "smartSuggestions": "Gợi ý món ăn thông minh",
+        "unlimitedSaves": "Lưu công thức không giới hạn"
+      },
+      "premiumSubtitle": "Trải nghiệm nấu ăn chuẩn chuyên nghiệp",
+      "premiumTitle": "Cookink Premium",
+      "trendingTitle": "Xu hướng nổi bật",
+      "trendingTags": {
+        "quickBreakfast": "Bữa sáng nhanh",
+        "weightLoss": "Giảm cân",
+        "sweets": "Đồ ngọt",
+        "vegetarian": "Ăn chay",
+        "picnic": "Dã ngoại",
+        "korean": "Món Hàn"
+      },
+      "upgradeNow": "Nâng cấp ngay"
+    },
+    "time": {
+      "daysAgo": "{{count}} ngày trước",
+      "hoursAgo": "{{count}} giờ trước",
+      "justNow": "Vừa xong",
+      "minutesAgo": "{{count}} phút trước"
+    },
+    "userFallbackName": "Người dùng CooKink",
+    "viewAllAction": "Xem tất cả",
+    "tab": {
+      "explore": "Khám phá",
+      "recipes": "Món ngon"
+    }
+  },
+  "header": {
+    "account": {
+      "changePassword": "Đổi mật khẩu",
+      "editProfileAria": "Chỉnh sửa hồ sơ",
+      "messages": "Nhắn tin",
+      "notifications": "Thông báo",
+      "premiumSubtitle": "Mở khóa tính năng nâng cao",
+      "premiumTitle": "CooKink Premium",
+      "profile": "Hồ sơ cá nhân"
+    },
+    "aiAssistant": "Trợ lý AI",
+    "brandHomeAria": "Về trang chủ CooKink",
+    "chooseTheme": "Chọn giao diện",
+    "createNewRecipe": "Tạo món mới",
+    "darkTheme": "Giao diện tối",
+    "deviceDefaultTheme": "Theo thiết bị",
+    "lightTheme": "Giao diện sáng",
+    "nav": {
+      "home": "Trang chủ",
+      "myProfile": "Hồ sơ tôi",
+      "premium": "Mua Premium"
+    },
+    "searchPlaceholder": "Tìm kiếm trên CooKink",
+    "userFallbackName": "Người dùng CooKink"
+  },
+  "messages": {
+    "aria": {
+      "backToChats": "Quay lại danh sách chat",
+      "conversationInfo": "Thông tin đoạn chat",
+      "closeConversationInfo": "Đóng thông tin đoạn chat",
+      "sendMessage": "Gửi tin nhắn"
+    },
+    "chatPanel": {
+      "directMessage": "Tin nhắn trực tiếp",
+      "loadingMessages": "Đang tải tin nhắn...",
+      "noMessagesYet": "Chưa có tin nhắn nào."
+    },
+    "empty": {
+      "title": "Chọn người dùng để bắt đầu trò chuyện",
+      "subtitle": "Bạn có thể nhắn tin cho những người dùng mà bạn và họ đều đang theo dõi nhau."
+    },
+    "errors": {
+      "loadChatsTitle": "Không thể tải danh sách chat",
+      "loadMessagesTitle": "Không thể tải tin nhắn",
+      "sendMessageTitle": "Không thể gửi tin nhắn",
+      "tryAgainLater": "Vui lòng thử lại sau.",
+      "reconnectAndTryAgain": "Vui lòng kết nối lại rồi thử lại.",
+      "messageTooLongTitle": "Tin nhắn quá dài",
+      "messageTooLongMessage": "Tin nhắn chỉ được tối đa 2000 ký tự."
+    },
+    "info": {
+      "actions": {
+        "profile": "Trang cá nhân",
+        "mute": "Tắt thông báo",
+        "report": "Báo cáo người dùng",
+        "block": "Chặn người dùng"
+      },
+      "sections": {
+        "chatInfo": "Thông tin về đoạn chat",
+        "mediaFiles": "File phương tiện và file",
+        "privacySupport": "Quyền riêng tư và hỗ trợ"
+      }
+    },
+    "sidebar": {
+      "title": "Tin nhắn",
+      "searchPlaceholder": "Tìm kiếm tin nhắn",
+      "loadingChats": "Đang tải danh sách chat...",
+      "empty": "Không tìm thấy đoạn chat."
+    },
+    "input": {
+      "placeholder": "Aa"
+    },
+    "userFallbackName": "Người dùng CooKink"
+  },
+  "media": {
+    "imageCarousel": {
+      "fallbackAlt": "Món ăn",
+      "imageAlt": "Ảnh món ăn {{index}}",
+      "nextAria": "Ảnh kế tiếp",
+      "previousAria": "Ảnh trước"
+    }
+  },
+  "imageCrop": {
+    "cannotCreateCanvas": "Không thể tạo canvas",
+    "cannotCropImage": "Không thể cắt ảnh"
+  },
+  "library": {
+    "attachedRecipesCount": "{{count}} công thức đính kèm",
+    "defaultIngredient": "Nguyên liệu",
+    "itemLabelPost": "bài viết",
+    "itemLabelRecipe": "công thức",
+    "loadError": "Không thể tải nội dung thư viện.",
+    "loadingContent": "Đang tải nội dung...",
+    "needLoginMessage": "Vui lòng đăng nhập để xem thư viện nội dung của bạn.",
+    "needLoginTitle": "Cần đăng nhập",
+    "newRecipe": "Công thức mới",
+    "noPostsMessage": "Các bài viết của bạn sẽ xuất hiện tại đây khi đã được tạo hoặc lưu.",
+    "noPostsTitle": "Chưa có bài viết nào",
+    "noRecipesMessage": "Các công thức của bạn sẽ xuất hiện tại đây khi đã được tạo hoặc lưu.",
+    "noRecipesTitle": "Chưa có công thức nào",
+    "searchPostsPlaceholder": "Tìm kiếm bài viết...",
+    "searchRecipesPlaceholder": "Tìm kiếm công thức...",
+    "sharedByCommunity": "Được chia sẻ từ cộng đồng CooKink.",
+    "tab": {
+      "myPosts": "Bài viết của tôi",
+      "myRecipes": "Công thức của tôi",
+      "savedPosts": "Đã lưu bài viết",
+      "savedPostsFull": "Bài viết đã lưu",
+      "savedRecipes": "Đã lưu công thức",
+      "savedRecipesFull": "Công thức đã lưu"
+    },
+    "userFallbackName": "Người dùng CooKink"
+  },
+  "router": {
+    "breadcrumb": {
+      "ariaLabel": "Breadcrumb",
+      "home": "Trang chủ"
+    },
+    "crumb": {
+      "accessDenied": "Truy cập bị từ chối",
+      "changePassword": "Đổi mật khẩu",
+      "createRecipe": "Tạo món mới",
+      "edit": "Chỉnh sửa",
+      "editProfile": "Chỉnh sửa hồ sơ",
+      "explore": "Khám phá",
+      "forgotPassword": "Quên mật khẩu",
+      "library": "Thư viện",
+      "messages": "Tin nhắn",
+      "payment": "Thanh toán",
+      "paymentCancelled": "Thanh toán đã hủy",
+      "paymentConfirmation": "Xác nhận thanh toán",
+      "paymentSuccess": "Thanh toán thành công",
+      "post": "Bài đăng",
+      "postDetail": "Chi tiết bài viết",
+      "posts": "Bài viết",
+      "premium": "CooKink Premium",
+      "profile": "Hồ sơ cá nhân",
+      "recipeDetail": "Chi tiết món ăn",
+      "recipes": "Công thức",
+      "resetPassword": "Đặt lại mật khẩu",
+      "search": "Tìm kiếm",
+      "settings": "Cài đặt"
+    }
+  },
+  "post": {
+    "actions": {
+      "save": "Lưu trữ",
+      "share": "Chia sẻ"
+    },
+    "attachedRecipes": {
+      "count": "{{count}} công thức đính kèm"
+    },
+    "comments": {
+      "commentInput": {
+        "addEmojiAria": "Thêm emoji",
+        "addImageAria": "Thêm ảnh",
+        "cancel": "Hủy",
+        "placeholder": "Viết bình luận của bạn...",
+        "replyingTo": "Đang trả lời {{name}}",
+        "submitAria": "Gửi bình luận"
+      },
+      "commentItem": {
+        "cancel": "Hủy",
+        "delete": "Xóa",
+        "deleted": "Đã xóa",
+        "deleting": "Đang xóa...",
+        "edit": "Chỉnh sửa",
+        "editPlaceholder": "Chỉnh sửa bình luận...",
+        "likeAria": "Thích bình luận",
+        "menuAria": "Mở menu bình luận",
+        "reply": "Trả lời",
+        "report": "Báo cáo",
+        "save": "Lưu",
+        "unlikeAria": "Bỏ thích bình luận",
+        "viewProfileAria": "Xem trang cá nhân của {{name}}"
+      },
+      "emptyDescription": "Hãy là người đầu tiên chia sẻ cảm nhận về món ăn này.",
+      "emptyTitle": "Chưa có bình luận nào",
+      "filterAria": "Bộ lọc bình luận",
+      "heading": "Bình luận",
+      "loadMore": "Xem thêm bình luận",
+      "quickSuggestions": {
+        "askMore": "Cho mình hỏi thêm",
+        "looksDelicious": "Trông ngon quá 😍",
+        "tryThis": "Mình sẽ thử làm"
+      },
+      "replyInput": {
+        "addEmojiAria": "Thêm emoji",
+        "addImageAria": "Thêm ảnh",
+        "cancel": "Hủy",
+        "placeholder": "Trả lời...",
+        "submitAria": "Gửi phản hồi"
+      },
+      "replyPlaceholder": "Trả lời {{name}}...",
+      "sortMine": "Bình luận của tôi",
+      "sortNewest": "Mới nhất",
+      "sortOldest": "Cũ nhất"
+    },
+    "create": {
+      "attachRecipe": "Gắn công thức",
+      "attachmentsSubtitle": "Chọn 1 hoặc nhiều công thức để chia sẻ cùng bài viết.",
+      "attachmentsTitle": "Công thức đính kèm",
+      "captionPlaceholder": "Gợi ý: Chia sẻ món ăn, bí quyết nấu nướng hoặc câu chuyện bếp của bạn...",
+      "captionTooLongInline": "Nội dung vượt quá {{count}} ký tự. Vui lòng rút gọn bài viết.",
+      "chooseRecipe": "Chọn công thức",
+      "contentTooLongMessage": "Bài viết chỉ được tối đa {{count}} ký tự.",
+      "contentTooLongTitle": "Nội dung quá dài",
+      "cookTimeMinutes": "{{minutes}} phút",
+      "discardAndLeave": "Rời đi",
+      "editTitle": "Chỉnh sửa bài viết",
+      "feeling": "Cảm xúc",
+      "audienceLabel": "Đối tượng hiển thị",
+      "audienceMenuAria": "Chọn đối tượng hiển thị",
+      "layoutLabel": "Cách trình bày: {{layout}}",
+      "layoutModal": {
+        "closeAria": "Đóng modal chọn cách hiển thị công thức",
+        "subtitle": "Chọn bố cục hiển thị cho công thức đính kèm trong bài viết.",
+        "title": "Cách hiển thị công thức"
+      },
+      "loadRecipesFailedTitle": "Không tải được công thức",
+      "missingContentMessage": "Hiện tại bạn cần thêm mô tả ngắn trước khi đăng bài viết.",
+      "missingContentTitle": "Thiếu nội dung",
+      "needLoginMessage": "Bạn cần đăng nhập để đăng bài viết.",
+      "needLoginTitle": "Cần đăng nhập",
+      "noRecipeSelected": "Chưa chọn công thức đính kèm.",
+      "recipeLayouts": {
+        "featured": "Nổi bật",
+        "horizontalGrid": "Lưới ngang",
+        "imageGrid": "Lưới ảnh",
+        "stack": "Xếp chồng"
+      },
+      "visibility": {
+        "friends": "Bạn bè",
+        "private": "Chỉ mình tôi",
+        "public": "Công khai"
+      },
+      "recipePicker": {
+        "clearAll": "Bỏ chọn tất cả",
+        "closeAria": "Đóng modal chọn công thức",
+        "confirm": "Xong",
+        "confirmWithCount": "Xong ({{count}})",
+        "emptyFavoriteSubtitle": "Hãy lưu công thức để chúng xuất hiện trong tab Yêu thích.",
+        "emptyFavoriteTitle": "Bạn chưa có công thức yêu thích nào.",
+        "emptySearchSubtitle": "Hãy thử từ khóa khác.",
+        "emptySearchTitle": "Không tìm thấy công thức phù hợp.",
+        "filterAria": "Bộ lọc",
+        "loading": "Đang tải công thức...",
+        "removeRecipeAria": "Bỏ chọn công thức",
+        "searchPlaceholder": "Tìm kiếm công thức...",
+        "selectedCount": "Đã chọn {{count}} công thức",
+        "selectedEmptyTitle": "Chưa có công thức nào được chọn",
+        "tabs": {
+          "all": "Tất cả",
+          "favorite": "Yêu thích"
+        }
+      },
+      "submit": "Đăng bài",
+      "submitFailedTitle": "Đăng bài thất bại",
+      "submitSuccessMessage": "Bài viết của bạn đã được chia sẻ.",
+      "submitSuccessTitle": "Đăng bài thành công",
+      "submitting": "Đang đăng...",
+      "stay": "Ở lại",
+      "title": "Tạo bài viết",
+      "tryAgainLater": "Vui lòng thử lại sau.",
+      "unknownTime": "Chưa rõ",
+      "unsavedMessage": "Bạn có thay đổi chưa được lưu. Nếu rời đi, các thay đổi trong bài viết sẽ bị mất.",
+      "unsavedTitle": "Bạn chưa lưu bài viết",
+      "update": "Lưu thay đổi",
+      "updateFailedTitle": "Cập nhật bài viết thất bại",
+      "updateSuccessMessage": "Bài viết của bạn đã được cập nhật.",
+      "updateSuccessTitle": "Cập nhật bài viết thành công",
+      "updating": "Đang lưu...",
+      "untitledRecipe": "Công thức chưa đặt tên",
+      "userFallbackName": "Người dùng CooKink"
+    },
+    "layoutSelector": {
+      "title": "Hiển thị công thức đính kèm",
+      "subtitle": "Chọn cách trình bày cho các công thức trong bài viết."
+    },
+    "detail": {
+      "commentFailedTitle": "Không thể gửi bình luận",
+      "commentSentMessage": "Bình luận của bạn đã được gửi.",
+      "commentSentTitle": "Đã gửi bình luận",
+      "defaultPostTitle": "Bài đăng",
+      "defaultUser": "Người dùng CooKink",
+      "deleteCommentConfirm": "Bạn có chắc muốn xóa bình luận này?",
+      "deleteCommentFailedTitle": "Xóa bình luận thất bại",
+      "deletePostConfirm": "Bạn có chắc chắn muốn xóa bài đăng này?",
+      "deletePostFailedMessage": "Có lỗi xảy ra khi xóa bài đăng.",
+      "deletePostFailedTitle": "Không thể xóa bài đăng",
+      "deletePostSuccessTitle": "Xóa bài đăng thành công",
+      "deletedCommentContent": "Bình luận đã được xóa.",
+      "deletedCommentMessage": "Bình luận của bạn đã được xóa.",
+      "deletedCommentTitle": "Đã xóa bình luận",
+      "like": "Thích",
+      "likeCommentFailedTitle": "Thích bình luận thất bại",
+      "likePostFailedTitle": "Thích bài viết thất bại",
+      "loadCommentsFailedTitle": "Không thể tải bình luận",
+      "loadPostError": "Không thể tải bài viết.",
+      "loadPostErrorTitle": "Tải bài viết thất bại",
+      "loadingPost": "Đang tải bài viết",
+      "needLoginCommentMessage": "Bạn cần đăng nhập để bình luận hoặc tương tác với bình luận.",
+      "needLoginLikePostMessage": "Bạn cần đăng nhập để thích bài viết.",
+      "needLoginSavePostMessage": "Bạn cần đăng nhập để lưu bài viết.",
+      "needLoginTitle": "Cần đăng nhập",
+      "newRecipe": "Công thức mới",
+      "notFoundError": "Không tìm thấy bài viết.",
+      "post": "Bài viết",
+      "postDoesNotExist": "Bài viết không tồn tại hoặc đã bị xóa.",
+      "savePostFailedTitle": "Lưu bài viết thất bại",
+      "tryAgain": "Vui lòng thử lại.",
+      "updateCommentFailedTitle": "Cập nhật bình luận thất bại",
+      "updatedCommentMessage": "Nội dung bình luận đã được lưu.",
+      "updatedCommentTitle": "Đã cập nhật bình luận",
+      "userFallbackName": "Người dùng CooKink"
+    },
+    "header": {
+      "deletePost": "Xóa bài đăng",
+      "editPost": "Chỉnh sửa bài đăng",
+      "fallbackUser": "Người dùng",
+      "menuAria": "Tùy chọn",
+      "reportPost": "Báo cáo bài đăng",
+      "viewMore": "Xem thêm",
+      "viewProfileAria": "Xem trang cá nhân của {{name}}",
+      "visibilityFriends": "Bạn bè",
+      "visibilityPrivate": "Chỉ mình tôi",
+      "visibilityPublic": "Công khai"
+    },
+    "recipeAttachment": {
+      "authorLabel": "Tác giả",
+      "cookTimeMinutes": "{{count}} phút",
+      "ingredientsLabel": "Nguyên liệu",
+      "ingredientsMissing": "Chưa cập nhật",
+      "moreRecipes": "công thức khác",
+      "openPostAria": "Xem chi tiết bài đăng",
+      "servings": "{{count}} người",
+      "unknownCookTime": "-- phút",
+      "unknownAuthor": "Chưa cập nhật",
+      "untitledRecipe": "Công thức chưa đặt tên"
+    },
+    "recipeCarousel": {
+      "nextAria": "Món kế tiếp",
+      "openRecipeAria": "Xem công thức",
+      "previousAria": "Món trước",
+      "selectRecipeAria": "Chọn món {{index}}",
+      "untitledRecipe": "Công thức"
+    },
+    "recipeInfo": {
+      "cookTimeMinutes": "{{count}} phút",
+      "ingredientsLabel": "Nguyên liệu:",
+      "ingredientsMissing": "Chưa cập nhật",
+      "ingredientsMissingTitle": "Chưa cập nhật nguyên liệu",
+      "millionViews": "{{count}}M lượt xem",
+      "openRecipe": "Xem chi tiết món",
+      "servings": "{{count}} người ăn",
+      "thousandViews": "{{count}}K lượt xem",
+      "unknownCookTime": "-- phút",
+      "unknownServings": "-- người ăn",
+      "unknownValue": "--",
+      "unknownViews": "-- lượt xem",
+      "untitledRecipe": "Công thức chưa đặt tên",
+      "views": "{{count}} lượt xem",
+      "zeroViews": "0 lượt xem"
+    }
+  },
+  "profile": {
+    "defaultName": "Trần Thế Thái",
+    "edit": {
+      "bio": "Tiểu sử",
+      "bioPlaceholder": "Chia sẻ đôi chút về niềm đam mê nấu nướng của bạn...",
+      "displayName": "Tên hiển thị",
+      "displayNamePlaceholder": "Nhập tên bạn muốn hiển thị",
+      "error": "Có lỗi xảy ra khi cập nhật thông tin.",
+      "errorUsernameTaken": "Tên đăng nhập này đã được sử dụng.",
+      "save": "Cập nhật hồ sơ",
+      "saving": "Đang lưu...",
+      "success": "Thông tin cá nhân đã được cập nhật thành công.",
+      "username": "Tên đăng nhập",
+      "usernamePlaceholder": "CooKink_Username"
+    },
+    "connections": {
+      "closeAria": "Đóng modal",
+      "defaultName": "Người dùng CooKink",
+      "empty": {
+        "followersDescription": "Khi có người theo dõi, họ sẽ xuất hiện tại đây.",
+        "followersTitle": "Chưa có follower nào",
+        "followingDescription": "Những tài khoản đang theo dõi sẽ hiển thị tại đây.",
+        "followingTitle": "Chưa following ai",
+        "friendsDescription": "Khi hai người follow nhau, họ sẽ trở thành bạn bè.",
+        "friendsTitle": "Chưa có bạn bè nào"
+      },
+      "followAction": "Theo dõi",
+      "followErrorTitle": "Không thể cập nhật follow",
+      "followingAction": "Đã follow",
+      "friend": "Bạn bè",
+      "friendsLoadError": "Không thể tải danh sách bạn bè.",
+      "loadError": "Không thể tải danh sách kết nối.",
+      "needLoginMessage": "Bạn cần đăng nhập để follow người dùng.",
+      "needLoginTitle": "Cần đăng nhập",
+      "processing": "Đang xử lý...",
+      "retry": "Thử lại",
+      "searchEmptyDescription": "Hãy thử tìm bằng tên hiển thị hoặc username khác.",
+      "searchEmptyTitle": "Không tìm thấy người dùng phù hợp",
+      "searchPlaceholder": "Tìm người dùng...",
+      "subtitle": "Theo dõi, bạn bè và những người nấu ăn bạn có thể quan tâm",
+      "tabs": {
+        "followers": "Người theo dõi",
+        "following": "Đang theo dõi",
+        "friends": "Bạn bè"
+      },
+      "tryAgainLater": "Vui lòng thử lại sau.",
+      "usernameFallback": "user",
+      "you": "Bạn"
+    },
+    "page": {
+      "about": "Giới thiệu",
+      "bioNotUpdated": "Chưa cập nhật tiểu sử",
+      "community": "Cộng đồng CooKink",
+      "createFirstPost": "Tạo bài đăng đầu tiên",
+      "createFirstRecipe": "Tạo công thức đầu tiên",
+      "createPostFeeling": "Cảm nghĩ",
+      "createPostPlaceholder": "Chia sẻ câu chuyện nấu ăn của bạn...",
+      "createRecipeAction": "Tạo công thức",
+      "createRecipeSubtitle": "Chia sẻ món ăn yêu thích của bạn với cộng đồng CooKink.",
+      "createRecipeTitle": "Tạo công thức mới",
+      "defaultIngredient": "Món ngon",
+      "difficulty": {
+        "easy": "Dễ",
+        "hard": "Khó",
+        "medium": "Trung bình"
+      },
+      "editProfile": "Chỉnh sửa hồ sơ",
+      "empty": {
+        "postsOtherDescription": "Hãy quay lại sau để xem những chia sẻ mới.",
+        "postsOtherTitle": "Người dùng này chưa có bài viết nào",
+        "postsOwnDescription": "Hãy chia sẻ câu chuyện nấu ăn đầu tiên của bạn với mọi người.",
+        "postsOwnTitle": "Chưa có bài viết nào",
+        "recipesOtherDescription": "Hãy quay lại sau để xem các món ngon mới.",
+        "recipesOtherTitle": "Người dùng này chưa có món ăn nào",
+        "recipesOwnDescription": "Hãy chia sẻ món ngon đầu tiên để truyền cảm hứng cho cộng đồng.",
+        "recipesOwnTitle": "Chưa có món ăn nào",
+        "savedDescription": "Những bài viết và món ngon bạn lưu sẽ xuất hiện tại đây.",
+        "savedTitle": "Chưa có bài viết hoặc món ngon nào được lưu"
+      },
+      "follow": {
+        "follow": "Theo dõi",
+        "following": "Đang theo dõi",
+        "friend": "Bạn bè"
+      },
+      "followErrorTitle": "Không thể cập nhật follow",
+      "joinedMonth": "Tham gia tháng {{month}}/{{year}}",
+      "latest": "Mới nhất",
+      "loadContentErrorTitle": "Không thể tải nội dung hồ sơ",
+      "loadProfileErrorTitle": "Không thể tải hồ sơ",
+      "manage": "Quản lý",
+      "message": "Nhắn tin",
+      "needLoginFollowMessage": "Bạn cần đăng nhập để follow người dùng.",
+      "needLoginTitle": "Cần đăng nhập",
+      "noPinnedRecipesOther": "Người dùng này chưa ghim công thức nào.",
+      "noPinnedRecipesOwn": "Bạn chưa ghim công thức nào.",
+      "notUpdated": "Chưa cập nhật",
+      "pinnedRecipes": "Công thức ghim",
+      "processing": "Đang xử lý...",
+      "savedPosts": "Bài viết đã lưu",
+      "savedRecipes": "Công thức đã lưu",
+      "sharedByCommunity": "Được chia sẻ từ cộng đồng CooKink",
+      "stats": {
+        "followers": "Người theo dõi",
+        "following": "Đang theo dõi"
+      },
+      "sort": {
+        "newest": "Mới nhất",
+        "oldest": "Cũ nhất",
+        "featured": "Nổi bật nhất"
+      },
+      "tabs": {
+        "posts": "Bài viết",
+        "recipes": "Công thức",
+        "saved": "Bộ sưu tập"
+      },
+      "tryAgainLater": "Vui lòng thử lại sau."
+    },
+    "personal": {
+      "avatarHint": "PNG, JPG, WEBP - Tối đa 5MB",
+      "avatarRemoved": "Ảnh đại diện đã được xóa.",
+      "avatarSectionTitle": "Ảnh hồ sơ",
+      "avatarUpdated": "Ảnh đại diện đã được cập nhật.",
+      "cancelChanges": "Hủy thay đổi",
+      "changeEmail": "Thay đổi",
+      "emailAlreadyUsed": "Email này đã được sử dụng.",
+      "emailRequired": "Vui lòng nhập email.",
+      "emailUnverified": "Chưa xác thực",
+      "emailVerificationFailed": "Xác thực email thất bại, vui lòng thử lại.",
+      "emailVerificationEmailLabel": "Email hiện tại",
+      "emailVerificationHint": "Bấm Xác thực ngay để nhận OTP qua email hiện tại.",
+      "emailVerificationModalDescription": "Gửi mã OTP về email hiện tại rồi nhập 6 số để hoàn tất xác thực.",
+      "emailVerificationModalTitle": "Xác thực email",
+      "emailVerificationOtpLabel": "Mã OTP 6 số",
+      "emailVerificationOtpPlaceholder": "000000",
+      "emailVerificationOtpRequired": "Vui lòng nhập mã xác thực email.",
+      "emailVerificationOtpSixDigits": "Vui lòng nhập đúng mã OTP 6 số.",
+      "emailVerificationSendFailed": "Không thể gửi mã xác thực email.",
+      "emailVerificationSent": "Mã xác thực đã được gửi đến email hiện tại.",
+      "emailVerificationSentTitle": "Đã gửi mã",
+      "emailVerified": "Đã xác thực",
+      "emailVerifiedMessage": "Email của bạn đã được xác thực.",
+      "emailVerifiedTitle": "Email đã xác thực",
+      "leaveDialog": {
+        "cancel": "Ở lại",
+        "confirm": "Thoát trang",
+        "description": "Bạn có thay đổi chưa lưu. Nếu thoát bây giờ, các chỉnh sửa sẽ không được áp dụng.",
+        "title": "Thoát chỉnh sửa hồ sơ?"
+      },
+      "phone": "Số điện thoại:",
+      "publicInfoNote": "Thông tin của bạn sẽ được hiển thị công khai trên hồ sơ CooKink.",
+      "removeAvatar": "Xóa ảnh",
+      "removeAvatarDialog": {
+        "cancel": "Giữ lại",
+        "confirm": "Xóa ảnh",
+        "description": "Ảnh đại diện hiện tại sẽ bị xóa khỏi hồ sơ của bạn.",
+        "title": "Xóa ảnh đại diện?"
+      },
+      "selectedFile": "Đã chọn: {{name}}",
+      "saveEmailBeforeVerify": "Vui lòng lưu email mới trước khi gửi mã xác thực.",
+      "sendEmailOtp": "Gửi mã",
+      "socialHint": "Thêm liên kết đến Instagram, Facebook, YouTube hoặc trang cá nhân khác.",
+      "socialLink": "Liên kết mạng xã hội",
+      "updateAction": "Cập nhật",
+      "uploadAvatar": "Upload ảnh",
+      "verifyEmail": "Xác thực",
+      "verifyNow": "Xác thực ngay",
+      "usernameCheckErrorMessage": "Không thể kiểm tra tên đăng nhập. Vui lòng thử lại.",
+      "usernameCheckingMessage": "Tên đăng nhập đang được kiểm tra. Vui lòng chờ trong giây lát.",
+      "usernameHelp": "CooKink ID chỉ có thể bao gồm chữ cái, chữ số, dấu gạch dưới và dấu chấm. Khi thay đổi CooKink ID, liên kết hồ sơ của bạn cũng sẽ thay đổi.",
+      "usernameStatus": {
+        "checking": "Đang kiểm tra",
+        "error": "Lỗi kiểm tra",
+        "valid": "Hợp lệ"
+      },
+      "usernameErrors": {
+        "pattern": "Vui lòng nhập CooKink ID hợp lệ.",
+        "duplicate": "CooKink ID này đã được sử dụng.",
+        "minlength": "CooKink ID phải có ít nhất 3 ký tự.",
+        "required": "CooKink ID không được để trống.",
+        "maxlength": "CooKink ID chỉ được tối đa 24 ký tự."
+      }
+    }
+  },
+  "admin": {
+    "login": {
+      "description": "Nhập tài khoản quản trị thật để xác nhận quyền truy cập dashboard.",
+      "eyebrow": "Admin Login",
+      "failed": "Đăng nhập quản trị thất bại, vui lòng thử lại.",
+      "identifierLabel": "Tài khoản quản trị",
+      "identifierPlaceholder": "Email hoặc username admin",
+      "missingFields": "Vui lòng nhập tài khoản và mật khẩu quản trị.",
+      "notAdmin": "Tài khoản này không có quyền quản trị.",
+      "passwordLabel": "Mật khẩu",
+      "passwordPlaceholder": "Nhập mật khẩu",
+      "submit": "Xác nhận đăng nhập",
+      "submitting": "Đang xác nhận...",
+      "successMessage": "Bạn đã vào khu vực quản trị CooKink.",
+      "successTitle": "Đăng nhập admin thành công",
+      "title": "Xác nhận quản trị viên"
+    },
+    "common": {
+      "columns": {
+        "status": "Trạng thái",
+        "updated": "Cập nhật"
+      },
+      "loading": "Đang tải...",
+      "next": "Sau",
+      "noData": "Không có dữ liệu",
+      "page": "Trang",
+      "previous": "Trước"
+    },
+    "posts": {
+      "columns": {
+        "interactions": "Tương tác",
+        "post": "Bài đăng"
+      },
+      "loadErrorTitle": "Không thể tải danh sách bài đăng",
+      "title": "Kiểm duyệt bài đăng"
+    },
+    "recipes": {
+      "columns": {
+        "recipe": "Công thức",
+        "views": "Lượt xem"
+      },
+      "loadErrorTitle": "Không thể tải danh sách công thức",
+      "title": "Kiểm duyệt công thức"
+    },
+    "reports": {
+      "actions": {
+        "delete": "Xoá nội dung",
+        "hide": "Ẩn nội dung",
+        "reject": "Bỏ qua"
+      },
+      "adminAction": "Hành động: ",
+      "adminNote": "Ghi chú admin: ",
+      "adminNoteLabel": "Ghi chú admin",
+      "confirmAction": "Bạn có chắc muốn {{action}} nội dung này không?",
+      "empty": "Không có báo cáo nào.",
+      "filters": {
+        "all": "Tất cả",
+        "comment": "Bình luận",
+        "post": "Bài đăng",
+        "rating": "Đánh giá",
+        "reason": "Lý do",
+        "recipe": "Công thức",
+        "targetType": "Loại nội dung"
+      },
+      "handledBy": "Người xử lý: ",
+      "loadErrorTitle": "Không thể lấy danh sách báo cáo",
+      "note": "Ghi chú:",
+      "optional": "Tuỳ chọn",
+      "preview": {
+        "comment": "Bình luận:",
+        "content": "Nội dung:",
+        "description": "Mô tả:",
+        "rating": "Đánh giá ({{count}} sao):",
+        "recipe": "Công thức:",
+        "reportCount": "Số lần bị báo cáo: {{count}}",
+        "status": "Trạng thái: {{status}}"
+      },
+      "previewUnavailable": "Nội dung không còn khả dụng hoặc đã bị xoá.",
+      "reportedContent": "Nội dung bị báo cáo:",
+      "reportedUser": "Người bị báo cáo: ",
+      "reporter": "Người báo cáo: ",
+      "resolveErrorTitle": "Lỗi khi xử lý báo cáo.",
+      "resolvedSuccessTitle": "Đã xử lý báo cáo.",
+      "subtitle": "Xem xét các nội dung bị người dùng báo cáo trên CooKink.",
+      "title": "Quản lý báo cáo",
+      "warningCount": "(Cảnh báo: {{count}})"
+    },
+    "settings": {
+      "autoHideDescription": "Ẩn nội dung bị báo cáo khi mức độ rủi ro cao.",
+      "autoHideTitle": "Tự động ẩn nội dung rủi ro cao",
+      "dailyDigestDescription": "Gửi bản tóm tắt trạng thái hằng ngày cho quản trị viên.",
+      "dailyDigestTitle": "Bản tin kiểm duyệt hằng ngày",
+      "requireReviewDescription": "Đưa công thức của người tạo mới vào hàng đợi trước khi xuất bản.",
+      "requireReviewTitle": "Yêu cầu duyệt công thức mới",
+      "title": "Cài đặt quản trị"
+    },
+    "users": {
+      "columns": {
+        "joined": "Ngày tham gia",
+        "name": "Tên",
+        "role": "Vai trò"
+      },
+      "loadErrorTitle": "Không thể tải danh sách người dùng",
+      "title": "Quản lý người dùng"
+    }
+  },
+  "recipe": {
+    "create": {
+      "addCoverImage": "Thêm ảnh đại diện",
+      "addGalleryImageButton": "Thêm ảnh món ăn",
+      "addIngredient": "Nguyên liệu",
+      "addSection": "Phần",
+      "addStep": "Thêm bước",
+      "addStepImage": "Thêm ảnh bước",
+      "cannotAddImageTitle": "Không thể thêm ảnh",
+      "cookTimeMinutes": "Thời gian hoàn thành (phút)",
+      "cookTimePlaceholder": "1 tiếng 30 phút",
+      "coverBadge": "Ảnh đại diện",
+      "coverHintLine1": "Bạn đã đăng hình món mình nấu ở đây chưa?",
+      "coverHintLine2": "Chia sẻ với mọi người thành phẩm nấu nướng của bạn!",
+      "coverImageAlt": "Ảnh đại diện",
+      "coverUpdatedMessage": "Ảnh đại diện đã được cập nhật.",
+      "createSuccessMessage": "Công thức của bạn đã được tạo.",
+      "createSuccessTitle": "Tạo công thức thành công",
+      "cropConfirm": "Xác nhận cắt ảnh",
+      "cropCoverImage": "Cắt ảnh đại diện",
+      "cropFailedTitle": "Cắt ảnh thất bại",
+      "cropImageTitle": "Cắt ảnh",
+      "deleteCoverImage": "Xoá ảnh đại diện",
+      "deleteImage": "Xoá ảnh",
+      "deleteImageMessage": "Ảnh sẽ bị gỡ khỏi danh sách ảnh món ăn.",
+      "deleteImageTitle": "Xoá ảnh này?",
+      "deleteConfirmTitle": "Xóa công thức",
+      "deleteConfirmMessage": "Bạn có chắc chắn muốn xóa công thức này không? Thao tác này không thể hoàn tác.",
+      "deleteSuccess": "Xóa công thức thành công.",
+      "deleteFailed": "Không thể xóa công thức.",
+      "deleteIngredient": "Xóa nguyên liệu",
+      "descriptionPlaceholder": "Hãy chia sẻ với mọi người về món này của bạn nhé...",
+      "discardAndLeave": "Rời đi",
+      "enterRecipeNameError": "Vui lòng nhập tên món.",
+      "firstStepPlaceholder": "Mô tả bước nấu đầu tiên...",
+      "galleryAddedMessage": "Ảnh món ăn đã được thêm.",
+      "galleryImageAlt": "Ảnh món ăn",
+      "galleryReplacedMessage": "Ảnh món ăn đã được thay.",
+      "tipCardTitle": "Mẹo nấu ngon",
+      "aiSuggestCardTitle": "Gợi ý từ AI",
+      "aiQuickPromptName": "Gợi ý tên món từ những nguyên liệu này",
+      "aiQuickPromptDescription": "Viết mô tả ngắn cho món ăn này",
+      "aiQuickPromptSteps": "Tạo các bước nấu nấu ăn cho công thức này",
+      "askMoreAi": "Hỏi thêm CooKink AI",
+      "imageNumber": "Ảnh {{number}}",
+      "ingredientPlaceholder": "Nhập nguyên liệu...",
+      "ingredients": "Nguyên liệu",
+      "loadFailedTitle": "Không thể tải công thức",
+      "loadingRecipe": "Đang tải công thức...",
+      "maxGalleryImagesMessage": "Chỉ được tối đa {{count}} ảnh món ăn.",
+      "nextImage": "Ảnh tiếp theo",
+      "previewImageAlt": "Xem chi tiết ảnh món ăn",
+      "previousImage": "Ảnh trước",
+      "publish": "Lên sóng ngay",
+      "publishConfirmTitle": "Sẵn sàng lên sóng?",
+      "publishConfirmDescription": "Công thức của bạn sẽ được xuất hiện trên trang món ngon <3",
+      "replaceCoverImage": "Thay ảnh đại diện",
+      "saveAndClose": "Lưu và đóng",
+      "saveFailedMessage": "Có lỗi xảy ra khi lưu công thức.",
+      "saveFailedTitle": "Lưu công thức thất bại",
+      "saving": "Đang lưu...",
+      "sectionTitlePlaceholder": "Nhập tiêu đề phần...",
+      "selectOneImageMessage": "Mỗi lần chỉ có thể chọn 1 ảnh.",
+      "selectOneImageTitle": "Chỉ chọn một ảnh",
+      "servings": "Khẩu phần",
+      "servingsPlaceholder": "2 người",
+      "setAsCover": "Đặt làm ảnh đại diện",
+      "stay": "Ở lại",
+      "stepImageAddedMessage": "Ảnh cho bước nấu đã được thêm.",
+      "stepPlaceholder": "Mô tả bước thực hiện...",
+      "steps": "Các bước",
+      "selectionDelete": "Tuỳ chọn xoá",
+      "seeMore": "Xem thêm",
+      "showLess": "Ẩn bớt",
+      "titlePlaceholder": "Tên món: Món canh bí ngon nhất nhà mình",
+      "tryAgain": "Vui lòng thử lại.",
+      "tryAgainLater": "Vui lòng thử lại sau.",
+      "unsavedMessage": "Bạn có thay đổi chưa được lưu. Nếu rời đi, các thay đổi trong công thức sẽ bị mất.",
+      "unsavedTitle": "Bạn chưa lưu công thức",
+      "updateSuccessMessage": "Công thức của bạn đã được cập nhật.",
+      "updateSuccessTitle": "Cập nhật công thức thành công",
+      "uploadFailedTitle": "Tải ảnh thất bại",
+      "uploadSuccessTitle": "Tải ảnh thành công",
+      "viewImageNumber": "Xem ảnh {{number}}",
+      "zoom": "Thu phóng"
+    },
+    "detail": {
+      "addToCollection": "Thêm vào bộ sưu tập",
+      "collection": {
+        "needLoginMessage": "Bạn cần đăng nhập để thêm công thức vào bộ sưu tập."
+      },
+      "cookingInstructions": "Hướng dẫn thực hiện",
+      "editRecipe": "Chỉnh sửa công thức",
+      "hoursMinutes": "{{hours}} giờ {{minutes}} phút",
+      "hoursOnly": "{{hours}} giờ",
+      "ingredients": "Nguyên liệu",
+      "loadError": "Không thể tải chi tiết công thức.",
+      "loadRecipeFailedTitle": "Tải công thức thất bại",
+      "mediumDifficulty": "Trung bình",
+      "minutesOnly": "{{minutes}} phút",
+      "moreOptionsTitle": "Thêm tùy chọn",
+      "needLoginSaveMessage": "Bạn cần đăng nhập để thực hiện thao tác này.",
+      "needLoginTitle": "Cần đăng nhập",
+      "newRecipe": "Công thức mới",
+      "noIngredientsInfo": "Công thức này chưa có danh sách nguyên liệu.",
+      "noStepsInfo": "Công thức này chưa thêm hướng dẫn nấu.",
+      "notFoundError": "Không tìm thấy công thức.",
+      "notUpdated": "Chưa được cập nhật",
+      "notes": "Ghi chú",
+      "print": "In",
+      "publishNow": "Lên sóng ngay",
+      "publishConfirmTitle": "Sẵn sàng lên sóng?",
+      "publishConfirmDescription": "Công thức của bạn sẽ được xuất hiện trên trang món ngon <3",
+      "publishSuccess": "Công thức đã được lên sóng!",
+      "publishFailed": "Không thể lên sóng công thức",
+      "report": "Báo cáo",
+      "status": {
+        "published": "Đã lên sóng",
+        "draft": "Món nháp"
+      },
+      "ratings": {
+        "cancel": "Hủy",
+        "chooseStar": "Chọn {{count}} sao",
+        "customerRatings": "đánh giá",
+        "customerReviews": "Đánh giá của mọi người",
+        "delete": "Xóa",
+        "deleteRatingConfirm": "Bạn có chắc chắn muốn xóa đánh giá này?",
+        "deleteRatingTitle": "Xóa đánh giá",
+        "deleteReplyConfirm": "Bạn có chắc chắn muốn xóa câu trả lời này?",
+        "deletedRatingMessage": "Đánh giá của bạn đã được xóa.",
+        "deletedReplyMessage": "Câu trả lời đã được xóa.",
+        "thankYouTitle": "Cảm ơn bạn đã đánh giá món ăn này!",
+        "thankYouSubtitle": "Đánh giá của bạn giúp cộng đồng có thêm nhiều lựa chọn tuyệt vời.",
+        "seeMoreReplies": "Xem thêm {{count}} trả lời",
+        "showLessReplies": "Ẩn bớt",
+        "deletedTitle": "Đã xóa",
+        "edit": "Chỉnh sửa",
+        "editReplySuccess": "Đã lưu chỉnh sửa câu trả lời.",
+        "editReplySuccessTitle": "Đã cập nhật câu trả lời",
+        "errorDeleteReply": "Không thể xoá câu trả lời.",
+        "errorEditReply": "Không thể lưu chỉnh sửa.",
+        "errorLike": "Không thể thích đánh giá.",
+        "errorReply": "Không thể trả lời đánh giá.",
+        "errorTitle": "Lỗi",
+        "like": "Thích",
+        "noRatings": "Chưa có đánh giá nào.",
+        "placeholder": "Bình luận của bạn về món ăn...",
+        "reply": "Trả lời",
+        "replyPlaceholder": "Nhập câu trả lời của bạn...",
+        "replySentMessage": "Đã gửi câu trả lời.",
+        "replySentTitle": "Đã trả lời",
+        "save": "Lưu",
+        "send": "Gửi",
+        "submit": "Gửi đánh giá",
+        "submittedMessage": "Đánh giá của bạn đã được ghi nhận.",
+        "submittedTitle": "Đã gửi đánh giá",
+        "subtitle": "Hãy chấm sao và để lại nhận xét ngắn về món ăn này.",
+        "title": "Đánh giá & bình luận",
+        "userRatingsTitle": "Đánh giá từ người dùng",
+        "replyingTo": "Đang trả lời "
+      },
+      "recipeMissingOrDeleted": "Công thức không tồn tại hoặc đã bị xóa.",
+      "save": "Yêu thích",
+      "saveStatusUpdateFailedTitle": "Không thể cập nhật trạng thái lưu",
+      "saved": "Đã yêu thích",
+      "savedMessage": "Công thức đã được lưu vào danh sách yêu thích.",
+      "savedTitle": "Đã lưu công thức",
+      "servingPortions": "{{count}} khẩu phần",
+      "share": "Chia sẻ",
+      "sharedByCommunity": "Công thức được chia sẻ từ cộng đồng CooKink.",
+      "stepNumber": "Bước {{order}}",
+      "tryAgain": "Vui lòng thử lại.",
+      "unsavedMessage": "Công thức đã được bỏ khỏi danh sách yêu thích.",
+      "unsavedTitle": "Đã bỏ lưu",
+      "userFallbackName": "Người dùng CooKink",
+      "viewAuthorProfileAria": "Xem trang cá nhân của {{name}}",
+      "viewsCount": "{{count}} lượt xem"
+    },
+    "attachedCarousel": {
+      "countLabel": "{{count}} món",
+      "emptyMessage": "Bài viết này chưa đính kèm công thức.",
+      "nextAria": "Công thức kế tiếp",
+      "previousAria": "Công thức trước",
+      "untitledRecipe": "Công thức"
+    },
+    "card": {
+      "communityAuthor": "Cộng đồng CooKink",
+      "defaultTag": "Món ngon",
+      "draftBadge": "Món nháp",
+      "favoriteAria": "Yêu thích món ăn",
+      "manageSaveAria": "Quản lý lưu món ăn",
+      "minuteUnit": "p",
+      "reportTitle": "Báo cáo công thức",
+      "servingsUnit": "phần",
+      "unfavoriteAria": "Bỏ yêu thích món ăn",
+      "views": "{{count}} lượt xem"
+    },
+    "editor": {
+      "defaultDraftTitle": "Bản nháp mới",
+      "leave": {
+        "deleteDraftAndLeave": "Xóa bản nháp và thoát",
+        "discardAndLeave": "Bỏ thay đổi và thoát",
+        "leaveEditor": "Thoát",
+        "localDraftMessage": "Bạn có thay đổi chưa lưu. Nếu rời khỏi bây giờ, nội dung mới sẽ bị mất.",
+        "persistedDraftMessage": "Bản nháp đã được lưu trước đó. Bạn có thể tiếp tục lưu, xóa bản nháp hoặc rời đi.",
+        "processing": "Đang xử lý...",
+        "saveDraftAndLeave": "Lưu nháp và thoát",
+        "title": "Rời khỏi trình soạn thảo?"
+      },
+      "steps": {
+        "info": {
+          "label": "Thông tin",
+          "subtitle": "Tên món, mô tả và ảnh đại diện"
+        },
+        "ingredients": {
+          "label": "Nguyên liệu",
+          "subtitle": "Danh sách nguyên liệu cần chuẩn bị"
+        },
+        "preview": {
+          "label": "Xem trước",
+          "subtitle": "Kiểm tra công thức trước khi lưu"
+        },
+        "steps": {
+          "label": "Các bước",
+          "subtitle": "Mô tả cách thực hiện món ăn"
+        }
+      }
+    }
+  },
+  "search": {
+    "clearFilters": "Bỏ sàng lọc",
+    "filters": "Sàng lọc",
+    "latest": "Mới nhất",
+    "newRecipe": "Công thức mới",
+    "noResult": "Không có công thức nào khớp với từ khóa hiện tại.",
+    "popular": "Phổ biến",
+    "searchPlaceholder": "Tìm món ngon, người dùng, bài đăng...",
+    "sharedByCommunity": "Công thức được chia sẻ từ cộng đồng CooKink.",
+    "title": "Bộ lọc",
+    "clearAll": "Xóa tất cả",
+    "sortBy": "Sắp xếp theo",
+    "cookingTime": "Thời gian hoàn thành",
+    "under15m": "Dưới 15 phút",
+    "under30m": "Dưới 30 phút",
+    "over30m": "Trên 30 phút",
+    "categories": "Danh mục",
+    "cookinkPremium": "Cookink Premium",
+    "cookinkPlusDesc": "Mở khóa video hướng dẫn chi tiết, trải nghiệm không quảng cáo và các công thức độc quyền.",
+    "upgradeNow": "Nâng cấp ngay",
+    "resultsFor": "Kết quả cho: '{{query}}'",
+    "tabRecipes": "Món ngon",
+    "tabSuggested": "Đề xuất",
+    "tabNewest": "Vừa lên sóng",
+    "tabUsers": "Người dùng",
+    "tabPosts": "Bài đăng",
+    "userPosts": "{{count}} bài đăng",
+    "userRecipes": "{{count}} món ngon",
+    "endOfResults": "Bạn đã xem hết kết quả.",
+    "enterKeyword": "Nhập từ khoá để tìm kiếm",
+    "enterKeywordDesc": "Hãy nhập từ khoá vào ô tìm kiếm ở trên để tìm công thức, người dùng hoặc bài đăng.",
+    "noResultsTitle": "Không tìm thấy kết quả nào cho \"{{query}}\"",
+    "noResultsDesc": "Chúng tôi không tìm thấy kết quả nào phù hợp. Hãy thử thay đổi bộ lọc hoặc sử dụng từ khóa khác.",
+    "tryAnotherSearch": "Thử tìm kiếm khác",
+    "adjustFilters": "Điều chỉnh bộ lọc",
+    "clearSearch": "Xóa tìm kiếm"
+  },
+  "report": {
+    "modal": {
+      "action": "Báo cáo",
+      "cancel": "Hủy",
+      "closeAria": "Đóng modal báo cáo",
+      "description": "Hãy cho chúng tôi biết vấn đề bạn gặp phải. CooKink sẽ xem xét báo cáo để giữ cộng đồng an toàn và tích cực.",
+      "duplicateTitle": "Bạn đã báo cáo nội dung này rồi.",
+      "minLengthError": "Vui lòng nhập ít nhất 5 ký tự.",
+      "optionalNoteLabel": "Ghi chú thêm (không bắt buộc)",
+      "optionalPlaceholder": "Bạn có thể mô tả thêm để admin dễ xem xét hơn...",
+      "otherNoteLabel": "Mô tả lý do báo cáo",
+      "otherPlaceholder": "Vui lòng mô tả vấn đề bạn muốn báo cáo...",
+      "submit": "Gửi báo cáo",
+      "submitFailed": "Không thể gửi báo cáo. Vui lòng thử lại.",
+      "successTitle": "Đã gửi báo cáo. Cảm ơn bạn đã giúp CooKink an toàn hơn.",
+      "targets": {
+        "comment": "Báo cáo bình luận",
+        "post": "Báo cáo bài đăng",
+        "rating": "Báo cáo đánh giá",
+        "recipe": "Báo cáo công thức"
+      }
+    },
+    "reason": {
+      "dangerousFood": {
+        "description": "Công thức, nguyên liệu hoặc hướng dẫn có thể gây hại.",
+        "label": "Thông tin nấu ăn nguy hiểm"
+      },
+      "falseInformation": {
+        "description": "Thông tin gây hiểu nhầm hoặc không chính xác.",
+        "label": "Thông tin sai sự thật"
+      },
+      "harassment": {
+        "description": "Công kích, xúc phạm hoặc làm phiền người khác.",
+        "label": "Quấy rối hoặc xúc phạm"
+      },
+      "intellectualProperty": {
+        "description": "Sử dụng nội dung, hình ảnh hoặc công thức không có quyền.",
+        "label": "Vi phạm bản quyền"
+      },
+      "other": {
+        "description": "Vấn đề khác chưa được liệt kê.",
+        "label": "Lý do khác"
+      },
+      "sensitive": {
+        "description": "Hình ảnh hoặc nội dung không phù hợp với cộng đồng.",
+        "label": "Nội dung nhạy cảm"
+      },
+      "spam": {
+        "description": "Nội dung quảng cáo, lặp lại hoặc gây phiền.",
+        "label": "Spam hoặc quảng cáo"
+      },
+      "violence": {
+        "description": "Kích động bạo lực, thù ghét hoặc phân biệt đối xử.",
+        "label": "Bạo lực hoặc thù ghét"
+      }
+    },
+    "target": {
+      "comment": "Bình luận",
+      "post": "Bài đăng",
+      "rating": "Đánh giá",
+      "recipe": "Công thức"
+    },
+    "status": {
+      "pending": "Chờ xử lý",
+      "rejected": "Đã bỏ qua",
+      "resolved": "Đã xử lý"
+    },
+    "adminAction": {
+      "delete": "Đã xóa nội dung",
+      "hide": "Đã ẩn nội dung",
+      "none": "Không có"
+    }
+  },
+  "payment": {
+    "cancel": {
+      "back": "Quay lại Premium",
+      "badge": "Thanh toán đã bị hủy",
+      "description": "Bạn có thể quay lại trang Premium để tạo giao dịch mới bất cứ lúc nào.",
+      "footer": "Thông tin của bạn vẫn được bảo mật trong suốt quá trình thanh toán.",
+      "info": {
+        "choosePlanDescription": "Dễ dàng chọn gói Premium phù hợp với nhu cầu của bạn.",
+        "choosePlanTitle": "Chọn lại gói",
+        "secureDescription": "Mọi giao dịch đều được mã hóa và bảo mật tuyệt đối.",
+        "secureTitle": "Thanh toán an toàn",
+        "supportDescription": "Đội ngũ hỗ trợ luôn sẵn sàng giúp bạn 24/7.",
+        "supportTitle": "Hỗ trợ nhanh"
+      },
+      "retry": "Mua lại Premium",
+      "title": "Giao dịch chưa hoàn tất"
+    },
+    "success": {
+      "back": "Quay lại Premium",
+      "badgeChecking": "Đang kiểm tra giao dịch",
+      "badgeFailed": "Thanh toán chưa thành công",
+      "badgePaid": "Thanh toán thành công",
+      "badgePending": "Đang chờ xác nhận",
+      "descriptionChecking": "Vui lòng chờ trong giây lát để hệ thống kiểm tra trạng thái giao dịch từ PayOS.",
+      "descriptionFailed": "Bạn có thể quay lại trang Premium để tạo giao dịch mới bất cứ lúc nào.",
+      "descriptionPaid": "Chào mừng bạn đến với CooKink Premium. Bạn có thể bắt đầu sử dụng các quyền lợi nâng cao ngay bây giờ.",
+      "descriptionPending": "Hệ thống đang chờ webhook PayOS xác nhận giao dịch. Hãy kiểm tra lại sau vài giây.",
+      "errorCheckStatus": "Không thể kiểm tra trạng thái thanh toán.",
+      "footerPaid": "Biên nhận thanh toán đã được ghi nhận và tài khoản của bạn đã được nâng cấp.",
+      "info": {
+        "aiDescription": "Gợi ý món ăn, công thức và ý tưởng nấu nướng thông minh hơn.",
+        "aiTitle": "Trợ lý AI",
+        "instantDescription": "Premium đã được kích hoạt ngay sau khi giao dịch được xác nhận.",
+        "instantTitle": "Kích hoạt tức thì",
+        "supportDescription": "Đội ngũ hỗ trợ luôn sẵn sàng giúp bạn khi cần.",
+        "supportTitle": "Hỗ trợ ưu tiên"
+      },
+      "missingOrderCode": "Thiếu orderCode trong đường dẫn thanh toán.",
+      "needLogin": "Bạn cần đăng nhập để kiểm tra trạng thái giao dịch.",
+      "orderCode": "Mã đơn hàng: {{code}}",
+      "primaryPaid": "Xem quyền lợi Premium",
+      "primaryRetry": "Kiểm tra lại",
+      "secondaryCheckingDescription": "Hệ thống sẽ tự động cập nhật kết quả sau khi nhận phản hồi từ PayOS.",
+      "secondaryCheckingTitle": "Đang kết nối với hệ thống thanh toán",
+      "secondaryFailedDescription": "Nếu giao dịch chưa thành công, bạn có thể quay lại trang Premium để chọn lại gói phù hợp.",
+      "secondaryFailedTitle": "Bạn vẫn có thể tạo giao dịch Premium mới",
+      "secondaryPendingDescription": "Vui lòng chờ thêm vài giây rồi bấm kiểm tra lại để cập nhật trạng thái mới nhất.",
+      "secondaryPendingTitle": "Giao dịch đang được xử lý",
+      "titleChecking": "Đang kiểm tra thanh toán",
+      "titleFailed": "Giao dịch chưa hoàn tất",
+      "titlePaid": "Premium đã được kích hoạt",
+      "titlePending": "Giao dịch đang chờ xác nhận"
+    }
+  },
+  "premium": {
+    "active": {
+      "badge": "Thành viên Premium",
+      "description": "Cảm ơn bạn đã đồng hành cùng CooKink. Hãy tiếp tục khám phá công thức không giới hạn, tận hưởng không gian không quảng cáo và bộ sưu tập độc quyền dành riêng cho bạn!",
+      "status": "Đang kích hoạt",
+      "title": "Chào {{name}}, bạn đang tận hưởng đặc quyền của CooKink Premium",
+      "titlePrefix": "Chào",
+      "titleSuffix": ", bạn đang tận hưởng đặc quyền của CooKink Premium",
+      "userFallback": "bạn"
+    },
+    "checkout": {
+      "failedMessage": "Không thể tạo thanh toán Premium.",
+      "failedTitle": "Thanh toán thất bại",
+      "missingLink": "Không nhận được link thanh toán từ PayOS."
+    },
+    "intro": {
+      "badge": "CooKink Premium",
+      "chips": {
+        "ai": "AI gợi ý món ăn",
+        "collections": "Bộ sưu tập không giới hạn",
+        "noAds": "Trải nghiệm không quảng cáo"
+      },
+      "description": "Mở khóa trợ lý AI, lưu công thức không giới hạn và tận hưởng trải nghiệm nấu ăn mượt mà hơn mỗi ngày.",
+      "optimized": "Được tối ưu cho trải nghiệm hằng ngày",
+      "preview": {
+        "aiTitle": "Trợ lý AI",
+        "collectionsTitle": "Bộ sưu tập không giới hạn",
+        "itemSubtitle": "Truy cập nhanh vào các công cụ Premium",
+        "newBadge": "Mới",
+        "noAdsTitle": "Không quảng cáo",
+        "subtitle": "Một trải nghiệm gọn, rõ và không phân tâm.",
+        "title": "Quyền lợi Premium"
+      },
+      "title": "Nấu ăn thông minh hơn với CooKink Premium"
+    },
+    "plans": {
+      "processing": "Đang xử lý...",
+      "activeCta": "Đang kích hoạt",
+      "currentPrivilege": "Đặc quyền đang sở hữu",
+      "unlockedBadge": "Đã mở khoá",
+      "basic": {
+        "badge": "Miễn phí",
+        "cta": "Bắt đầu miễn phí",
+        "ctaLoggedOut": "Đăng nhập để nhận ngay",
+        "features": [
+          "Đăng và chia sẻ công thức",
+          "Lưu món yêu thích",
+          "Tương tác bài viết",
+          "Tạo hồ sơ cá nhân"
+        ],
+        "name": "CooKink Basic",
+        "price": "Miễn phí",
+        "sidePrice": "0đ/tháng",
+        "subtitle": "Dành cho mọi người"
+      },
+      "currentPremiumCta": "Thành viên Premium",
+      "monthly": {
+        "badge": "Phổ biến nhất",
+        "cta": "Nâng cấp ngay",
+        "features": [
+          "Tất cả quyền lợi Basic",
+          "Trợ lý AI gợi ý món ăn",
+          "Lưu bộ sưu tập không giới hạn",
+          "Ưu tiên hiển thị bài đăng",
+          "Trải nghiệm không quảng cáo"
+        ],
+        "oldPrice": "39.000đ/tháng",
+        "price": "19.000đ",
+        "subtitle": "monthly"
+      },
+      "premium": {
+        "name": "CooKink Premium"
+      },
+      "saleLabel": "Giảm giá",
+      "yearly": {
+        "badge": "Tiết kiệm hơn",
+        "cta": "Chọn gói năm",
+        "features": [
+          "Tất cả quyền lợi Premium",
+          "Tiết kiệm hơn so với gói tháng",
+          "Trợ lý AI nâng cao",
+          "Lưu công thức & bộ sưu tập không giới hạn",
+          "Ưu tiên hỗ trợ"
+        ],
+        "oldPrice": "290.000đ/năm",
+        "price": "190.000đ",
+        "subtitle": "yearly"
+      }
+    }
+  },
+  "settings": {
+    "aboutApplication": "Về ứng dụng",
+    "comingSoonMessage": "Tính năng \"{{feature}}\" sẽ sớm được cập nhật.",
+    "comingSoonTitle": "Sắp ra mắt",
+    "deactivateAccount": "Vô hiệu hoá tài khoản",
+    "deactivateWarning": "Tính năng này chưa được kích hoạt để đảm bảo an toàn dữ liệu.",
+    "darkMode": "Giao diện tối",
+    "helpFaq": "Trợ giúp / Câu hỏi thường gặp",
+    "notifications": "Thông báo",
+    "otherSettings": "Cài đặt khác",
+    "password": "Mật khẩu",
+    "premium": "CooKink Premium",
+    "premiumActive": "Đang hoạt động",
+    "premiumUpgrade": "Nâng cấp",
+    "profileDetails": "Thông tin cá nhân",
+    "supportAndAccount": "Hỗ trợ & tài khoản"
+  },
+  "sidebar": {
+    "accountMenu": "Menu tài khoản",
+    "openAccountMenu": "Mở menu tài khoản"
+  },
+  "system": {
+    "notFoundBrand": "CooKink",
+    "notFoundCopyright": "© 2026 CooKink. Cộng đồng nấu ăn dành cho mọi nhà",
+    "notFoundHomeAction": "Về trang chủ",
+    "notFoundMessage": "URL của nội dung này đã bị thay đổi hoặc không còn tồn tại.",
+    "notFoundSuggestion": "Nếu bạn đang lưu URL này, hãy thử truy cập lại từ trang chủ thay vì dùng URL đã lưu.",
+    "notFoundTitle": "Không tìm thấy nội dung"
+  },
+  "toast": {
+    "closeNotification": "Đóng thông báo"
+  }
+}

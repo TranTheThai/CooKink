@@ -2,6 +2,8 @@ const express = require('express');
 const router = express.Router();
 const { assist } = require('../controllers/aiController');
 
-router.post('/assist', assist);
+const { requireAuth } = require('../middlewares/authMiddleware');
+
+router.post('/assist', requireAuth, assist);
 
 module.exports = router;

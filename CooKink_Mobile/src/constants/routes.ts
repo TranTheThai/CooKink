@@ -1,0 +1,15 @@
+export const APP_ROUTES = {
+  tabs: '/(tabs)',
+  home: '/(tabs)',
+  plan: '/(tabs)/plan',
+  search: '/(tabs)/search',
+  searchInput: '/search-input',
+  create: '/create',
+  saved: '/(tabs)/saved',
+  profile: '/(tabs)/profile',
+  settings: '/settings',
+  notifications: '/notifications',
+  signIn: '/(auth)/login',
+  signUp: '/(auth)/register',
+  recipeDetail: (id: string) => `/recipe/${id}`,
+} as const;

@@ -8,14 +8,26 @@ const {
   updateRecipe,
   deleteRecipe,
 } = require('../controllers/recipeController');
+const { trackRecipeViewHandler } = require('../controllers/viewController');
 const {
-  listRecipeComments,
-  createRecipeComment,
-} = require('../controllers/commentController');
+  upsertRecipeRatingHandler,
+  deleteRecipeRatingHandler,
+  listRecipeRatingsHandler,
+  toggleRecipeRatingLikeHandler,
+  createRecipeRatingReplyHandler,
+  deleteRecipeRatingReplyHandler,
+  updateRecipeRatingReplyHandler,
+} = require('../controllers/recipeRatingController');
 
 router.get('/', optionalAuth, listRecipes);
-router.get('/:id/comments', optionalAuth, listRecipeComments);
-router.post('/:id/comments', requireAuth, createRecipeComment);
+router.post('/:id/view', optionalAuth, trackRecipeViewHandler);
+router.get('/:id/ratings', optionalAuth, listRecipeRatingsHandler);
+router.post('/:id/rating', requireAuth, upsertRecipeRatingHandler);
+router.delete('/:id/rating', requireAuth, deleteRecipeRatingHandler);
+router.post('/:id/ratings/:ratingId/like', requireAuth, toggleRecipeRatingLikeHandler);
+router.post('/:id/ratings/:ratingId/replies', requireAuth, createRecipeRatingReplyHandler);
+router.delete('/:id/ratings/:ratingId/replies/:replyId', requireAuth, deleteRecipeRatingReplyHandler);
+router.put('/:id/ratings/:ratingId/replies/:replyId', requireAuth, updateRecipeRatingReplyHandler);
 router.get('/:id', optionalAuth, getRecipe);
 router.post('/', requireAuth, createRecipe);
 router.put('/:id', requireAuth, updateRecipe);

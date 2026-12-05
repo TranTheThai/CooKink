@@ -3,19 +3,32 @@
   "version": "0.1.0",
   "private": true,
   "type": "commonjs",
-  "main": "src/server.js",
+  "main": "server.js",
   "scripts": {
-    "dev": "nodemon src/server.js",
-    "start": "node src/server.js"
+    "dev": "nodemon server.js",
+    "start": "node server.js",
+    "backfill:collections": "node scripts/backfillCollections.js",
+    "migrate:ratings:dry": "node src/scripts/migrateRatings.js --dry-run",
+    "migrate:ratings": "node src/scripts/migrateRatings.js",
+    "backfill:comments:dry": "node src/scripts/backfillComments.js --dry-run",
+    "backfill:comments": "node src/scripts/backfillComments.js",
+    "migrate:posts:remove-images:dry": "node src/scripts/removePostImages.js --dry-run",
+    "migrate:posts:remove-images": "node src/scripts/removePostImages.js"
   },
   "dependencies": {
+    "@payos/node": "^2.0.5",
     "bcryptjs": "^2.4.3",
     "cloudinary": "^2.9.0",
     "cors": "^2.8.5",
     "dotenv": "^16.4.5",
+    "expo-server-sdk": "^6.1.0",
     "express": "^4.19.2",
     "jsonwebtoken": "^9.0.2",
-    "mongoose": "^8.5.2"
+    "mongoose": "^8.5.2",
+    "node-cron": "^4.2.1",
+    "nodemailer": "^8.0.11",
+    "openai": "^4.80.0",
+    "socket.io": "^4.8.3"
   },
   "devDependencies": {
     "nodemon": "^3.1.4"

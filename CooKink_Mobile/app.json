@@ -5,9 +5,11 @@
     "scheme": "cookink",
     "version": "1.0.0",
     "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
     "platforms": [
       "ios",
-      "android"
+      "android",
+      "web"
     ],
     "icon": "./assets/icon.png",
     "splash": {
@@ -17,18 +19,22 @@
     },
     "plugins": [
       "expo-router",
-      "expo-font"
+      "expo-font",
+      "expo-secure-store"
     ],
     "ios": {
+      "bundleIdentifier": "com.cookink.app",
       "infoPlist": {
         "NSPhotoLibraryUsageDescription": "Cho phép CooKink truy cập thư viện ảnh để tải ảnh món ăn."
       }
     },
     "android": {
+      "package": "com.cookink.app",
       "permissions": [
         "READ_MEDIA_IMAGES",
         "READ_EXTERNAL_STORAGE"
-      ]
+      ],
+      "usesCleartextTraffic": true
     }
   }
 }

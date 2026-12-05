@@ -1,11 +1,17 @@
 const mongoose = require('mongoose');
 
-const ingredientSchema = new mongoose.Schema(
+const ingredientItemSchema = new mongoose.Schema(
   {
-    name: { type: String },
-    quantity: { type: String },
+    id: { type: String },
+    type: { type: String, enum: ['section', 'ingredient'], required: true },
+    title: { type: String },
+    rawText: { type: String },
+    amount: { type: Number, default: null },
+    amountText: { type: String },
     unit: { type: String },
-    note: { type: String },
+    ingredientName: { type: String },
+    parsed: { type: Boolean, default: false },
+    order: { type: Number },
   },
   { _id: false }
 );
@@ -14,10 +20,15 @@ const stepSchema = new mongoose.Schema(
   {
     order: { type: Number },
     text: { type: String },
-    imageUrl: { type: String },
+    stepImages: [{ type: String }],
   },
   { _id: false }
 );
+
+const removeLegacyPrepTime = (_doc, ret) => {
+  delete ret.prepTimeMin;
+  return ret;
+};
 
 const recipeSchema = new mongoose.Schema(
   {
@@ -26,22 +37,71 @@ const recipeSchema = new mongoose.Schema(
     description: { type: String },
     coverImageUrl: { type: String },
     images: [{ type: String }],
-    servings: { type: Number },
-    prepTimeMin: { type: Number },
+    servings: {
+      type: new mongoose.Schema(
+        {
+          rawText: { type: String },
+          amount: { type: Number },
+          unit: { type: String },
+        },
+        { _id: false }
+      ),
+      default: null,
+    },
     cookTimeMin: { type: Number },
-    ingredients: [ingredientSchema],
+    ingredientItems: [ingredientItemSchema],
     steps: [stepSchema],
     tags: [{ type: String }],
     isPublic: { type: Boolean, default: false, index: true },
-    publishedAt: { type: Date, default: null },
-    saveCount: { type: Number, default: 0 },
-    averageRating: { type: Number, default: 0 },
-    ratingCount: { type: Number, default: 0 },
+    isDeleted: { type: Boolean, default: false, index: true },
+    publishedAt: { type: Date },
+    saveCount: { type: Number },
+    averageRating: { type: Number },
+    ratingCount: { type: Number },
+    viewCount: { type: Number, default: 0 },
+    contentStatus: {
+      type: String,
+      enum: ['active', 'hidden', 'deleted'],
+      default: 'active',
+      index: true,
+    },
+    reportCount: {
+      type: Number,
+      default: 0,
+    },
+    shortId: {
+      type: String,
+      required: true,
+      unique: true,
+      index: true,
+    },
+    categories: [
+      {
+        type: mongoose.Schema.Types.ObjectId,
+        ref: 'Category',
+        index: true,
+      },
+    ],
+    categorySource: {
+      type: String,
+      enum: ['user', 'ai', 'none'],
+      default: 'none',
+    },
+    categoryAutoClassifiedAt: {
+      type: Date,
+      default: null,
+    },
   },
-  { timestamps: true }
+  {
+    timestamps: true,
+    toJSON: { transform: removeLegacyPrepTime },
+    toObject: { transform: removeLegacyPrepTime },
+  }
 );
 
 recipeSchema.index({ isPublic: 1, publishedAt: -1 });
 recipeSchema.index({ authorId: 1, isPublic: 1, updatedAt: -1 });
+recipeSchema.index({ createdAt: -1, _id: -1 });
+recipeSchema.index({ authorId: 1, createdAt: -1, _id: -1 });
 
 module.exports = mongoose.model('Recipe', recipeSchema);

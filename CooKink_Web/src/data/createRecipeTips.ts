@@ -1,0 +1,17 @@
+export const mockCookingTips = [
+  'Nếm từng lớp gia vị thay vì nêm thật nhiều ở cuối để món ăn cân bằng hơn.',
+  'Làm nóng chảo trước khi cho dầu để nguyên liệu áp chảo thơm và ít bị dính.',
+  'Thấm khô thịt, cá hoặc đậu hũ trước khi chiên để bề mặt giòn hơn.',
+  'Cho rau xanh vào gần cuối để giữ màu tươi và độ giòn tự nhiên.',
+  'Để thịt nghỉ vài phút sau khi nấu giúp phần nước ngọt phân bố đều hơn.',
+  'Phi thơm hành, tỏi ở lửa vừa để không bị cháy đắng.',
+  'Giữ lại một ít nước luộc mì hoặc nước dùng để chỉnh độ sánh cho sốt.',
+  'Ướp nguyên liệu ít nhất 15 phút nếu muốn gia vị thấm đều hơn.',
+  'Dùng lửa nhỏ khi kho hoặc hầm để món ăn mềm và đậm vị.',
+  'Thêm rau thơm sau cùng để mùi hương nổi bật hơn.',
+  'Cắt nguyên liệu cùng kích thước để chín đều trong một lần nấu.',
+  'Nêm chua, ngọt, mặn theo từng chút nhỏ để dễ kiểm soát vị.',
+  'Không đảo quá nhiều khi áp chảo để nguyên liệu có màu đẹp.',
+  'Chuẩn bị sẵn nguyên liệu trước khi bật bếp để thao tác nhanh và gọn hơn.',
+  'Dùng dao sắc giúp cắt nguyên liệu đẹp hơn và an toàn hơn.',
+] as const;

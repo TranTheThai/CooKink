@@ -31,6 +31,7 @@ coverage/
 
 # Tooling
 .vite/
+.turbo/
 
 # Expo / React Native (managed)
 .expo/
